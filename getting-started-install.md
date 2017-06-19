@@ -3,7 +3,7 @@
 
 通过官方网站下载安装包并解压，如下图所示：
 
-![](http://imgur.com/a/X36K4)
+![](http://imgur.com/Y9Kh6BX)
 
 2、创建数据库
 
