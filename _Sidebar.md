@@ -1,4 +1,4 @@
-**SiteServer CMS 新手入门**
+**新手入门**
 * [SiteServer CMS 适合谁](https://github.com/siteserver/cms/wiki/getting-started-can-do)
 * [SiteServer CMS 如何开始](https://github.com/siteserver/cms/wiki/getting-started-how-start)
 * [SiteServer CMS 术语](https://github.com/siteserver/cms/wiki/getting-started-semantics) 
@@ -7,6 +7,8 @@
 * [安装 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-install)
 * [升级 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-upgrade)
 * [开始使用 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
+* [常见问题](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
+* [使用官方资源](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
 
 **内容发布与管理**
 * [如何创建一个网站](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
@@ -80,7 +82,7 @@
 * [商城插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
 * [开发自己的插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
 
-**SiteServer CMS 源码及二次开发**
+**源码及二次开发**
 * [SiteServer CMS 数据字典](https://github.com/siteserver/cms/wiki/dev-data-dictionary)
 * [SiteServer CMS 源码入门](https://github.com/siteserver/cms/wiki/dev-introduction-to-the-source-code.html)
 * [如何开发自己的插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
