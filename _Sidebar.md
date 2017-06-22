@@ -10,8 +10,16 @@
 
 **创建管理网站**
 * [如何创建站点](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-* [利用站点模板复制一个新站点](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+* [用站点模板克隆一个站点](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
 * [快速创建一个全新站点](https://github.com/siteserver/cms/wiki/getting-started-submission)
+
+**SiteServer CMS 工具箱**
+* [SiteServer CMS 提交表单](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
+* [SiteServer CMS 信息采集](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+* [SiteServer CMS 广告管理](https://github.com/siteserver/cms/wiki/getting-started-submission)
+* [SiteServer CMS 流量统计](https://github.com/siteserver/cms/wiki/getting-started-submission)
+* [SiteServer CMS 站内链接](https://github.com/siteserver/cms/wiki/getting-started-submission)
+* [SiteServer CMS 数据备份](https://github.com/siteserver/cms/wiki/getting-started-submission)
 
 **源码及二次开发**
 * [如何阅读源码](https://github.com/siteserver/cms/wiki/code-organization.md)
@@ -22,114 +30,4 @@
 **参与贡献**
 * [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
 * [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-
-**参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
+* [路线图](https://github.com/siteserver/cms/wiki/roadmap) 
