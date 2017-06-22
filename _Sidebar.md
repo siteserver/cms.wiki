@@ -8,10 +8,11 @@
 * [SiteServer 能做什么](https://github.com/siteserver/cms/wiki/getting-started-can-do)
 * [SiteServer 如何开始](https://github.com/siteserver/cms/wiki/getting-started-how-start)
 * [SiteServer 术语](https://github.com/siteserver/cms/wiki/getting-started-semantics) 
+* [SiteServer 最新版](http://cms.siteserver.cn/download.html) 
 * [系统运行环境要求](https://github.com/siteserver/cms/wiki/getting-started-environment)
-* [安装SiteServer](https://github.com/siteserver/cms/wiki/getting-started-install)
-* [升级SiteServer](https://github.com/siteserver/cms/wiki/getting-started-upgrade)
-* [开始使用SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
+* [安装 SiteServer](https://github.com/siteserver/cms/wiki/getting-started-install)
+* [升级 SiteServer](https://github.com/siteserver/cms/wiki/getting-started-upgrade)
+* [开始使用 SiteServer](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
 
 **新手入门**
 * [后台实用技巧（一）](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
