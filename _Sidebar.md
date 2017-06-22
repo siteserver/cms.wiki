@@ -1,9 +1,3 @@
-**SitServer CMS 开发**
-* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
-* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
-* [源代码结构](https://github.com/siteserver/cms/wiki/code-organization.md)
-
 **新手入门**
 * [SiteServer 适合谁](https://github.com/siteserver/cms/wiki/getting-started-can-do)
 * [SiteServer 如何开始](https://github.com/siteserver/cms/wiki/getting-started-how-start)
@@ -19,7 +13,13 @@
 * [权限分配及审核设置](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
 * [用户投稿说明](https://github.com/siteserver/cms/wiki/getting-started-submission)
 
-**二次开发**
+**源码及二次开发**
+* [如何阅读源码](https://github.com/siteserver/cms/wiki/code-organization.md)
+* [SiteServer CMS数据字典](https://github.com/siteserver/cms/wiki/dev-data-dictionary)
+* [SiteServer CMS源码入门](https://github.com/siteserver/cms/wiki/dev-introduction-to-the-source-code.html)
 * [源码解读之登录](https://github.com/siteserver/cms/wiki/dev-source-code-login)
-* [SiteServer CMS 5.0 源码入门](https://github.com/siteserver/cms/wiki/dev-introduction-to-the-source-code.html)
-* [SiteServer CMS 5.0 数据字典](https://github.com/siteserver/cms/wiki/dev-data-dictionary)
+
+**参与贡献**
+* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
+* [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
+* [路线图](https://github.com/siteserver/cms/wiki/roadmap)
