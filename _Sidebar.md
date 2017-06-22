@@ -5,10 +5,10 @@
 * [源代码结构](https://github.com/siteserver/cms/wiki/code-organization.md)
 
 **新手入门**
+* [SiteServer 术语](https://github.com/siteserver/cms/wiki/getting-started-semantics)
 * [系统安装说明](https://github.com/siteserver/cms/wiki/getting-started-install)
 * [系统升级说明](https://github.com/siteserver/cms/wiki/getting-started-upgrade)
 * [系统运行环境要求](https://github.com/siteserver/cms/wiki/getting-started-environment)
-* [新建站点说明](https://github.com/siteserver/cms/wiki/getting-started-create)
 * [新建站点说明](https://github.com/siteserver/cms/wiki/getting-started-create)
 * [后台实用技巧（一）](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
 * [权限分配及审核设置](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
