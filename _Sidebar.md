@@ -5,11 +5,14 @@
 * [源代码结构](https://github.com/siteserver/cms/wiki/code-organization.md)
 
 **新手入门**
-* [SiteServer 术语](https://github.com/siteserver/cms/wiki/getting-started-semantics)
-* [系统安装说明](https://github.com/siteserver/cms/wiki/getting-started-install)
-* [系统升级说明](https://github.com/siteserver/cms/wiki/getting-started-upgrade)
+* [SiteServer 能做什么](https://github.com/siteserver/cms/wiki/getting-started-can-do)
+* [SiteServer 如何开始](https://github.com/siteserver/cms/wiki/getting-started-how-start)
+* [SiteServer 术语](https://github.com/siteserver/cms/wiki/getting-started-semantics) 
 * [系统运行环境要求](https://github.com/siteserver/cms/wiki/getting-started-environment)
-* [新建站点说明](https://github.com/siteserver/cms/wiki/getting-started-create)
+* [安装SiteServer](https://github.com/siteserver/cms/wiki/getting-started-install)
+* [升级SiteServer](https://github.com/siteserver/cms/wiki/getting-started-upgrade)
+* [开始使用SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
+**新手入门**
 * [后台实用技巧（一）](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
 * [权限分配及审核设置](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
 * [用户投稿说明](https://github.com/siteserver/cms/wiki/getting-started-submission)
