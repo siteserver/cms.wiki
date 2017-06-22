@@ -12,6 +12,7 @@
 * [安装SiteServer](https://github.com/siteserver/cms/wiki/getting-started-install)
 * [升级SiteServer](https://github.com/siteserver/cms/wiki/getting-started-upgrade)
 * [开始使用SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
+
 **新手入门**
 * [后台实用技巧（一）](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
 * [权限分配及审核设置](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
