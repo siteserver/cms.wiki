@@ -9,10 +9,26 @@
 * [开始使用 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
 
 **内容发布与管理**
+* [如何创建一个网站](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
+* [网站管理](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
+* [快速创建一个栏目](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
 * [网站栏目管理](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
+* [快速发布一篇内容](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
 * [网站内容管理](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
 * [投稿内容管理](https://github.com/siteserver/cms/wiki/getting-started-submission)
 * [评论内容管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+
+**模板制作与STL标签语言**
+* [如何制作一个模板](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
+* [模板的四种类型](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+* [如何使用包含文件](https://github.com/siteserver/cms/wiki/getting-started-submission)
+* [STL标签语言如何入门](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [STL标签语言参考](http://stl.siteserver.cn) 
+* [模板常见功能示例：栏目导航](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [模板常见功能示例：内容列表分页](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [模板常见功能示例：内容分页](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [模板常见功能示例：焦点轮播](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [模板常见功能示例：站内搜索](https://github.com/siteserver/cms/wiki/getting-started-submission) 
 
 **SiteServer CMS 工具箱**
 * [SiteServer CMS 提交表单](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
