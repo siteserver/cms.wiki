@@ -29,6 +29,8 @@
 * [模板技巧示例：内容分页](https://github.com/siteserver/cms/wiki/getting-started-submission) 
 * [模板技巧示例：焦点轮播](https://github.com/siteserver/cms/wiki/getting-started-submission) 
 * [模板技巧示例：站内搜索](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [模板技巧示例：提交与显示评论](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [模板技巧示例：提交表单与显示](https://github.com/siteserver/cms/wiki/getting-started-submission) 
 
 **SiteServer CMS 工具箱**
 * [SiteServer CMS 提交表单](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
