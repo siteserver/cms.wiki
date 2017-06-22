@@ -5,7 +5,7 @@
 * [源代码结构](https://github.com/siteserver/cms/wiki/code-organization.md)
 
 **新手入门**
-* [SiteServer 能做什么](https://github.com/siteserver/cms/wiki/getting-started-can-do)
+* [SiteServer 适合谁](https://github.com/siteserver/cms/wiki/getting-started-can-do)
 * [SiteServer 如何开始](https://github.com/siteserver/cms/wiki/getting-started-how-start)
 * [SiteServer 术语](https://github.com/siteserver/cms/wiki/getting-started-semantics) 
 * [SiteServer 最新版](http://cms.siteserver.cn/download.html) 
