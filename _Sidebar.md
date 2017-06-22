@@ -17,8 +17,7 @@
 * [网站栏目管理](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
 * [快速发布一篇内容](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
 * [网站内容管理](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-* [投稿内容管理](https://github.com/siteserver/cms/wiki/getting-started-submission)
-* [评论内容管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [投稿内容管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
 * [评论内容管理](https://github.com/siteserver/cms/wiki/getting-started-submission)
 * [生成页面管理](https://github.com/siteserver/cms/wiki/getting-started-submission)
 
