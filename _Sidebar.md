@@ -33,6 +33,25 @@
 * [模板技巧示例：提交表单](https://github.com/siteserver/cms/wiki/getting-started-submission) 
 * [模板技巧示例：投票](https://github.com/siteserver/cms/wiki/getting-started-submission) 
 
+**设置 SiteServer CMS**
+* [站点配置管理](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
+* [内容管理设置](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
+* [评论管理设置](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
+* [跨站转发设置](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
+* [站点属性设置](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+* [内容模型管理](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+* [联动字段管理](https://github.com/siteserver/cms/wiki/getting-started-submission)
+* [内容字段管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [栏目字段管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [栏目组管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [内容组管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [内容标签管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [上传设置](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [定时任务管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [短信服务商管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [敏感词管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [后台访问限制](https://github.com/siteserver/cms/wiki/getting-started-submission)  
+
 **SiteServer CMS 工具箱**
 * [SiteServer CMS 提交表单](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
 * [SiteServer CMS 信息采集](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
@@ -40,6 +59,8 @@
 * [SiteServer CMS 流量统计](https://github.com/siteserver/cms/wiki/getting-started-submission)
 * [SiteServer CMS 站内链接](https://github.com/siteserver/cms/wiki/getting-started-submission)
 * [SiteServer CMS 数据备份](https://github.com/siteserver/cms/wiki/getting-started-submission)
+* [SiteServer CMS 用户投稿](https://github.com/siteserver/cms/wiki/getting-started-submission)
+* [SiteServer CMS 实用工具](https://github.com/siteserver/cms/wiki/getting-started-submission)
 
 **源码及二次开发**
 * [如何阅读源码](https://github.com/siteserver/cms/wiki/code-organization.md)
