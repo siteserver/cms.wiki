@@ -1,4 +1,4 @@
-**新手入门**
+**SiteServer CMS 新手入门**
 * [SiteServer CMS 适合谁](https://github.com/siteserver/cms/wiki/getting-started-can-do)
 * [SiteServer CMS 如何开始](https://github.com/siteserver/cms/wiki/getting-started-how-start)
 * [SiteServer CMS 术语](https://github.com/siteserver/cms/wiki/getting-started-semantics) 
@@ -69,16 +69,21 @@
 * [SiteServer CMS 数据备份](https://github.com/siteserver/cms/wiki/getting-started-submission)
 * [SiteServer CMS 用户中心](https://github.com/siteserver/cms/wiki/getting-started-submission)
 * [SiteServer CMS 实用工具](https://github.com/siteserver/cms/wiki/getting-started-submission)
+* [SiteServer CMS 统计分析](https://github.com/siteserver/cms/wiki/getting-started-submission)
 
-**SiteServer CMS 用户管理**
-* [管理员管理](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-* [用户管理](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+**SiteServer CMS 插件**
+* [如何使用插件](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
+* [OSS阿里云存储插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+* [问卷调查插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+* [投票插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+* [微信插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+* [商城插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+* [开发自己的插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
 
-**源码及二次开发**
-* [如何阅读源码](https://github.com/siteserver/cms/wiki/code-organization.md)
-* [SiteServer CMS数据字典](https://github.com/siteserver/cms/wiki/dev-data-dictionary)
-* [SiteServer CMS源码入门](https://github.com/siteserver/cms/wiki/dev-introduction-to-the-source-code.html)
-* [源码解读之登录](https://github.com/siteserver/cms/wiki/dev-source-code-login)
+**SiteServer CMS 源码及二次开发**
+* [SiteServer CMS 数据字典](https://github.com/siteserver/cms/wiki/dev-data-dictionary)
+* [SiteServer CMS 源码入门](https://github.com/siteserver/cms/wiki/dev-introduction-to-the-source-code.html)
+* [如何开发自己的插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
 
 **参与贡献**
 * [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
