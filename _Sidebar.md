@@ -1,14 +1,14 @@
 **新手入门**
-* [SiteServer CMS适合谁](https://github.com/siteserver/cms/wiki/getting-started-can-do)
-* [SiteServer CMS如何开始](https://github.com/siteserver/cms/wiki/getting-started-how-start)
-* [SiteServer CMS术语](https://github.com/siteserver/cms/wiki/getting-started-semantics) 
-* [SiteServer CMS最新版](http://cms.siteserver.cn/download.html) 
+* [SiteServer CMS 适合谁](https://github.com/siteserver/cms/wiki/getting-started-can-do)
+* [SiteServer CMS 如何开始](https://github.com/siteserver/cms/wiki/getting-started-how-start)
+* [SiteServer CMS 术语](https://github.com/siteserver/cms/wiki/getting-started-semantics) 
+* [SiteServer CMS 最新版](http://cms.siteserver.cn/download.html) 
 * [系统运行环境要求](https://github.com/siteserver/cms/wiki/getting-started-environment)
-* [安装SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-install)
-* [升级SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-upgrade)
-* [开始使用SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
+* [安装 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-install)
+* [升级 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-upgrade)
+* [开始使用 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
 
-**使用SiteServer CMS**
+**使用 SiteServer CMS**
 * [后台实用技巧（一）](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
 * [权限分配及审核设置](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
 * [用户投稿说明](https://github.com/siteserver/cms/wiki/getting-started-submission)
