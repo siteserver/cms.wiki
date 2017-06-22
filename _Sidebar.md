@@ -8,10 +8,10 @@
 * [升级 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-upgrade)
 * [开始使用 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
 
-**使用 SiteServer CMS**
-* [后台实用技巧（一）](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-* [权限分配及审核设置](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-* [用户投稿说明](https://github.com/siteserver/cms/wiki/getting-started-submission)
+**创建管理网站**
+* [如何创建站点](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
+* [利用站点模板复制一个新站点](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+* [快速创建一个全新站点](https://github.com/siteserver/cms/wiki/getting-started-submission)
 
 **源码及二次开发**
 * [如何阅读源码](https://github.com/siteserver/cms/wiki/code-organization.md)
