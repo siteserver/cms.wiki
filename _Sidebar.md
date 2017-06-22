@@ -8,7 +8,7 @@
 * [升级 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-upgrade)
 * [开始使用 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
 
-**网站内容管理**
+**内容发布与管理**
 * [网站栏目管理](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
 * [网站内容管理](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
 * [投稿内容管理](https://github.com/siteserver/cms/wiki/getting-started-submission)
