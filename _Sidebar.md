@@ -60,8 +60,7 @@
 * [后台访问限制](https://github.com/siteserver/cms/wiki/getting-started-submission)  
 * [日志阈值设置](https://github.com/siteserver/cms/wiki/getting-started-submission) 
 * [管理员相关设置](https://github.com/siteserver/cms/wiki/getting-started-submission)  
-* [用户相关设置](https://github.com/siteserver/cms/wiki/getting-started-submission)  
-* [服务组件设置](https://github.com/siteserver/cms/wiki/getting-started-submission)    
+* [用户相关设置](https://github.com/siteserver/cms/wiki/getting-started-submission)    
 
 **SiteServer CMS 工具箱**
 * [SiteServer CMS 提交表单](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
@@ -73,6 +72,7 @@
 * [SiteServer CMS 用户中心](https://github.com/siteserver/cms/wiki/getting-started-submission)
 * [SiteServer CMS 实用工具](https://github.com/siteserver/cms/wiki/getting-started-submission)
 * [SiteServer CMS 统计分析](https://github.com/siteserver/cms/wiki/getting-started-submission)
+* [SiteServer CMS 服务组件](https://github.com/siteserver/cms/wiki/getting-started-submission)  
 
 **SiteServer CMS 插件**
 * [如何使用插件](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
