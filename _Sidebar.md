@@ -1,7 +1,7 @@
 **新手入门**
 * [SiteServer CMS 适合谁](https://github.com/siteserver/cms/wiki/getting-started-can-do)
 * [SiteServer CMS 如何开始](https://github.com/siteserver/cms/wiki/getting-started-how-start)
-* [SiteServer CMS 术语](https://github.com/siteserver/cms/wiki/SiteServer-CMS-术语) 
+* [SiteServer CMS 术语大全](https://github.com/siteserver/cms/wiki/SiteServer-CMS-术语大全) 
 * [SiteServer CMS 最新版](http://cms.siteserver.cn/download.html) 
 * [系统运行环境要求](https://github.com/siteserver/cms/wiki/getting-started-environment)
 * [安装 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-install)
