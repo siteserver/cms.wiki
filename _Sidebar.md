@@ -21,11 +21,12 @@
 * [生成页面管理](https://github.com/siteserver/cms/wiki/getting-started-submission)
 
 **模板制作与STL标签语言**
-* [模板制作入门](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
+* 模板制作入门
     * [如何制作一个模板](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-* [模板的四种类型](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-* [如何使用包含文件](https://github.com/siteserver/cms/wiki/getting-started-submission)
-* [STL标签语言如何入门](https://github.com/siteserver/cms/wiki/getting-started-submission)  
+    * [STL标签语言如何入门](https://github.com/siteserver/cms/wiki/getting-started-submission)
+* 模板进阶
+    * [模板的四种类型](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+    * [如何使用包含文件](https://github.com/siteserver/cms/wiki/getting-started-submission)  
 * [模板技巧示例：网站导航](https://github.com/siteserver/cms/wiki/getting-started-submission) 
 * [模板技巧示例：内容分页](https://github.com/siteserver/cms/wiki/getting-started-submission) 
 * [模板技巧示例：显示图片](https://github.com/siteserver/cms/wiki/getting-started-submission) 
