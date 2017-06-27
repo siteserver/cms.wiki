@@ -20,7 +20,7 @@
 * [评论内容管理](https://github.com/siteserver/cms/wiki/getting-started-submission)
 * [生成页面管理](https://github.com/siteserver/cms/wiki/getting-started-submission)
 
-**模板制作与STL标签语言**
+**模板制作**
 * 模板制作入门
     * [如何制作一个模板](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
     * [STL标签语言如何入门](https://github.com/siteserver/cms/wiki/getting-started-submission)
@@ -75,14 +75,18 @@
 * [SiteServer CMS 统计分析](https://github.com/siteserver/cms/wiki/getting-started-submission)
 * [SiteServer CMS 服务组件](https://github.com/siteserver/cms/wiki/getting-started-submission)  
 
-**SiteServer CMS 插件**
-* [如何使用插件](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-* [OSS阿里云存储插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-* [问卷调查插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-* [投票插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-* [微信插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-* [商城插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-* [开发自己的插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+**插件开发**
+* 插件开发入门
+    * [什么是插件](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
+    * [如何使用插件](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
+    * [插件开发环境准备](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+    * [从零开始创建一个插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+* 插件进阶
+    * [创建/升级插件表结构](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+* 插件API参考
+* 插件开发实例
+    * [OSS插件开发实例](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+    * [投票插件开发实例](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
 
 **源码及二次开发**
 * [SiteServer CMS 数据字典](https://github.com/siteserver/cms/wiki/dev-data-dictionary)
