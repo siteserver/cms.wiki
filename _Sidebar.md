@@ -27,12 +27,12 @@
 * 模板进阶
     * [模板的四种类型](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
     * [如何使用包含文件](https://github.com/siteserver/cms/wiki/getting-started-submission)  
-* [模板STL参考](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+* [模板STL参考](http://stl.siteserver.cn) 
 * 模板制作实例
     * [模板制作实例：网站导航](https://github.com/siteserver/cms/wiki/getting-started-submission) 
     * [模板制作实例：内容分页](https://github.com/siteserver/cms/wiki/getting-started-submission) 
     * [模板制作实例：显示图片](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-    * [模板制作实例：播放音频视频](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+    * [模板制作实例：播放音视频](https://github.com/siteserver/cms/wiki/getting-started-submission) 
     * [模板制作实例：站内搜索](https://github.com/siteserver/cms/wiki/getting-started-submission) 
     * [模板制作实例：内容评论](https://github.com/siteserver/cms/wiki/getting-started-submission) 
     * [模板制作实例：提交表单](https://github.com/siteserver/cms/wiki/getting-started-submission) 
