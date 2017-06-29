@@ -43,10 +43,13 @@
 + 一个政府部门的官网及其各级下属单位的网站组成的政府网站群；
 + 一一个政府单位的单个网站;
 
-比如SiteServer CMS的典型客户国家新闻出版广电总局网站群，包括
+比如SiteServer CMS 的典型客户国家新闻出版广电总局网站群，包括
 <br>部委官网：http://www.sapprft.gov.cn
 <br>国家版权局网站：http://www.ncac.gov.cn
 <br>中国扫黄打非网：http://www.shdf.gov.cn
 <br>中国农家书屋网：http://www.zgnjsw.gov.cn
 <br>中国记者网：http://press.gapp.gov.cn
 <br>以及新闻总署各个司局部门的几十个网站。通过SiteServer CMS 系统的应用和实施，总局网站群都集中在一个系统上，很好的实现了避免重复建设，以集中共享的资源库为基础、安全可控的云平台为依托，打造协同联动、规范高效的政府网站集群。
+
+#### 典型应用场景五：各种基于SiteServer CMS 进行二次开发
+
