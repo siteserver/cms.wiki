@@ -143,40 +143,40 @@ https://www.microsoft.com/zh-CN/download/details.aspx?id=42642 <br />
 
 网络上关于Sql Server安装的教程太多了，所以在这只是纯粹图例，不再文字描述了。
 
-![](http://upload-images.jianshu.io/upload_images/5966555-6720704fb0db6f98.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/5146663.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-93a1ea7ec4bebfa2.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/37022875.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-227accad832c4a53.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/1325166.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-e072ab693783d90e.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/29106912.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-40a5e549f438cb32.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/47398058.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-d72a678e0aae4a97.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/67680113.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-c74c4f6703792b79.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/46974827.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-647c294efe7b05e3.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/11978780.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-57a7940f0886b9d5.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/71365500.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-51f0fbfff492d30c.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/85406115.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-626bb2dbd5713180.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/25223541.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-74dc8d8b6175c2fc.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/11652966.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-512cf5a533a1df73.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/42158756.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-13134ab0d4b155e8.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/51417436.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-643e2198c1488772.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/86732224.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-bf7555caf77d3974.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/21876133.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-ca581ea1eb04b38a.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/82200916.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-5dc8ee1fc4906c17.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/80984391.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-8d483c6d3d380130.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/92775814.jpg)
