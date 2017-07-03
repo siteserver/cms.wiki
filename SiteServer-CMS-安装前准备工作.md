@@ -43,7 +43,7 @@ IIS是Internet Information Services的缩写，意为互联网信息服务，是
 
 ![](http://upload-images.jianshu.io/upload_images/5966555-253cd9e2bfe08017.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-fdd1961797fe33e6.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://upload-images.jianshu.io/upload_images/5966555-21dac7dfea4cba37.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 注意：打√的选项下面为全选，方圈的下面按照图中打√的选择即可。
 
