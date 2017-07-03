@@ -64,7 +64,9 @@ IIS是Internet Information Services的缩写，意为互联网信息服务，是
 6、检验IIS是否能够正常工作
 
 最简单的检测方法就是打开浏览器，输入：<br />
-http://localhost 或者 http://127.0.0.1 <br />
+` http://localhost ` <br />
+或者 <br />
+` http://127.0.0.1 ` <br />
 如果能显示以下图片则表示IIS已经正常工作了：
 
 ![](http://upload-images.jianshu.io/upload_images/5966555-b517d90aa012effe.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
