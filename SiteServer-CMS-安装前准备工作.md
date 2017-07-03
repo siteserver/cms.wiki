@@ -16,7 +16,7 @@ http://docs.siteserver.cn/getting-started/environment.html <br />
 再来说软件，在这也只需要记住一句话：<br />
 **只要你电脑安装的操作系统是Win7及后续版本（Win2008、Win8、Win2012、Win10、Win2016），表示你的电脑就有条件安装SiteServer CMS，否则无论你硬件配置多高也是不可能安装运行SiteServer CMS。**
 
-![](http://upload-images.jianshu.io/upload_images/5966555-ae81cdf03f5d8864.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/98405478.jpg)
 
 如果操作系统符合要求的话，那接下来要怎么样才能使得软件环境能运行SiteServer CMS 系统呢？很简单，三步解决问题：<br />
 1、安装IIS（IIS6.0及以后版本）；<br />
@@ -31,7 +31,7 @@ IIS是Internet Information Services的缩写，意为互联网信息服务，是
 
 1、点击开始→控制面板，然后再点击程序，勿点击卸载程序，否则到不了目标系统界面。
 
-![](http://upload-images.jianshu.io/upload_images/5966555-0c5cb0e5169b6496.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/34757118.jpg)
 
 2、然后在程序和功能下面，点击打开和关闭windows功能。
 
