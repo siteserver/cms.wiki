@@ -12,32 +12,32 @@
 
 **内容发布与管理**
 * [如何创建一个网站]
-* [网站管理](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-* [快速创建一个栏目](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-* [网站栏目管理](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-* [快速发布一篇内容](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-* [网站内容管理](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-* [投稿内容管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-* [评论内容管理](https://github.com/siteserver/cms/wiki/getting-started-submission)
-* [生成页面管理](https://github.com/siteserver/cms/wiki/getting-started-submission)
+* [网站管理]
+* [快速创建一个栏目]
+* [网站栏目管理] 
+* [快速发布一篇内容] 
+* [网站内容管理] 
+* [投稿内容管理] 
+* [评论内容管理] 
+* [生成页面管理] 
 
 **模板制作**
 * 模板制作入门
-    * [如何制作一个模板](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-    * [STL标签语言如何入门](https://github.com/siteserver/cms/wiki/getting-started-submission)
+    * [如何制作一个模板] 
+    * [STL标签语言如何入门] 
 * 模板进阶
-    * [模板的四种类型](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-    * [如何使用包含文件](https://github.com/siteserver/cms/wiki/getting-started-submission)  
+    * [模板的四种类型] 
+    * [如何使用包含文件]  
 * [模板STL参考](http://stl.siteserver.cn) 
 * 模板制作实例
-    * [模板制作实例：网站导航](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-    * [模板制作实例：内容分页](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-    * [模板制作实例：显示图片](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-    * [模板制作实例：播放音视频](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-    * [模板制作实例：站内搜索](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-    * [模板制作实例：内容评论](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-    * [模板制作实例：提交表单](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-    * [模板制作实例：投票](https://github.com/siteserver/cms/wiki/getting-started-submission) 
+    * [模板制作实例：网站导航] 
+    * [模板制作实例：内容分页] 
+    * [模板制作实例：显示图片]  
+    * [模板制作实例：播放音视频] 
+    * [模板制作实例：站内搜索] 
+    * [模板制作实例：内容评论] 
+    * [模板制作实例：提交表单] 
+    * [模板制作实例：投票] 
 
 **设置 SiteServer CMS**
 * [站点配置管理](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
