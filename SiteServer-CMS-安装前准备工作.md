@@ -43,7 +43,7 @@ IIS是Internet Information Services的缩写，意为互联网信息服务，是
 
 ![](http://upload-images.jianshu.io/upload_images/5966555-253cd9e2bfe08017.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-8cc6962a958d6ac1.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://upload-images.jianshu.io/upload_images/5966555-fdd1961797fe33e6.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 注意：打√的选项下面为全选，方圈的下面按照图中打√的选择即可。
 
@@ -53,11 +53,11 @@ IIS是Internet Information Services的缩写，意为互联网信息服务，是
 
 5、再打开控制面板---系统和安全---管理工具。
 
-![](http://upload-images.jianshu.io/upload_images/5966555-18b8426212f58374.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240) <br />
+![](http://upload-images.jianshu.io/upload_images/5966555-18b8426212f58374.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240) 
 
-![](http://upload-images.jianshu.io/upload_images/5966555-18b8426212f58374.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240) <br />
+![](http://upload-images.jianshu.io/upload_images/5966555-18b8426212f58374.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240) 
 
-![](http://upload-images.jianshu.io/upload_images/5966555-00f2852444be8017.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)<br />
+![](http://upload-images.jianshu.io/upload_images/5966555-8cc6962a958d6ac1.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 如果看到以上图标，表示IIS安装成功了。
 
