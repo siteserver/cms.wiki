@@ -119,7 +119,8 @@ https://www.microsoft.com/zh-CN/download/details.aspx?id=42642 <br />
 如果是先安装IIS，再安装.NET Framework，系统可以正常解析.aspx页面。
 但是，如果是先安装了.NET Framework，再安装IIS，则会由于相关的IIS组件没有得到.NET的更新，而导致无法正常解析.aspx页面。
 
-解决办法如下：<br />
+解决办法如下：
+
 点击“开始”按钮，看到下面有个文本输入框:
 
 ![](http://upload-images.jianshu.io/upload_images/5966555-b365b285167a9a3c.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
@@ -138,7 +139,8 @@ https://www.microsoft.com/zh-CN/download/details.aspx?id=42642 <br />
 
 #### 四、安装Sql Server（以Win7 + Sql Server2008为例）
 
-网络上类似教程太多了，所以在这只是纯粹图例，不再文字描述了。
+网络上关于Sql Server安装的教程太多了，所以在这只是纯粹图例，不再文字描述了。
+
 ![](http://upload-images.jianshu.io/upload_images/5966555-6720704fb0db6f98.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 ![](http://upload-images.jianshu.io/upload_images/5966555-93a1ea7ec4bebfa2.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
