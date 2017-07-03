@@ -124,16 +124,16 @@ https://www.microsoft.com/zh-CN/download/details.aspx?id=42642 <br />
 
 ![](http://upload-images.jianshu.io/upload_images/5966555-b365b285167a9a3c.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-在文本输入框中输入：
-` CMD `
+在文本输入框中输入：<br />
+` CMD ` <br />
 再回车，则出现：
 
 ![](http://upload-images.jianshu.io/upload_images/5966555-a864b40666648a33.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-在上图命令行窗口中输入：
-`    cd C:\Windows\Microsoft.NET\Framework\v4.0.30319 `
-回车，再输入：
-`    aspnet_regiis -i `
+在上图命令行窗口中输入：<br />
+`    cd C:\Windows\Microsoft.NET\Framework\v4.0.30319 ` <br />
+回车，再输入：<br />
+`    aspnet_regiis -i ` <br />
 显示ASP.NET<4.0.30319>安装完毕。 系统又可以正常解析.aspx页面了。
 
 #### 四、安装Sql Server（以Win7 + Sql Server2008为例）
