@@ -11,7 +11,7 @@
 * [使用官方资源](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
 
 **内容发布与管理**
-* [如何创建一个网站]()
+* [如何创建一个网站]
 * [网站管理](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
 * [快速创建一个栏目](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
 * [网站栏目管理](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
