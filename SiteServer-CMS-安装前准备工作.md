@@ -30,17 +30,22 @@ http://docs.siteserver.cn/getting-started/environment.html <br />
 IIS是Internet Information Services的缩写，意为互联网信息服务，是由微软公司提供的基于运行Microsoft Windows的互联网基本服务。最初是Windows NT版本的可选包，随后内置在Windows 2000、Windows XP Professional和Windows Server 2003一起发行，但在Windows XP Home版本上并没有IIS。IIS是一种Web（网页）服务组件，其中包括Web服务器、FTP服务器、NNTP服务器和SMTP服务器，分别用于网页浏览、文件传输、新闻服务和邮件发送等方面，它使得在网络（包括互联网和局域网）上发布信息成了一件很容易的事。
 
 1、点击开始→控制面板，然后再点击程序，勿点击卸载程序，否则到不了目标系统界面。
+
 ![](http://upload-images.jianshu.io/upload_images/5966555-0c5cb0e5169b6496.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 2、然后在程序和功能下面，点击打开和关闭windows功能。
+
 ![](http://upload-images.jianshu.io/upload_images/5966555-e7ba36f5c2c0c11a.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-3、进入Windows功能窗口，然后看到internet信息服务选项，然后按照图中设置即可，注意：打√的选项下面为全选，方圈的下面按照图中打√的选择即可。
+3、进入Windows功能窗口，然后看到internet信息服务选项，然后按照图中设置即可。
+
 ![](http://upload-images.jianshu.io/upload_images/5966555-e85dfa71eb183f7e.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 ![](http://upload-images.jianshu.io/upload_images/5966555-253cd9e2bfe08017.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 ![](http://upload-images.jianshu.io/upload_images/5966555-fdd1961797fe33e6.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+注意：打√的选项下面为全选，方圈的下面按照图中打√的选择即可。
 
 4、然后确定，会进入系统安装设置，此时可能需要等待两三分钟的样子。
 
@@ -48,19 +53,20 @@ IIS是Internet Information Services的缩写，意为互联网信息服务，是
 
 5、再打开控制面板---系统和安全---管理工具。
 
-![](http://upload-images.jianshu.io/upload_images/5966555-d849a34fd3a2e45a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://upload-images.jianshu.io/upload_images/5966555-18b8426212f58374.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240) <br />
 
-![](http://upload-images.jianshu.io/upload_images/5966555-18b8426212f58374.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://upload-images.jianshu.io/upload_images/5966555-18b8426212f58374.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240) <br />
 
-![](http://upload-images.jianshu.io/upload_images/5966555-79ed42256f6b88d6.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://upload-images.jianshu.io/upload_images/5966555-79ed42256f6b88d6.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240) <br />
 
 如果看到以上图标，表示IIS安装成功了。
 
 6、检验IIS是否能够正常工作
 
-最简单的检测方法就是打开浏览器，输入：
-http://localhost 或者 http://127.0.0.1
+最简单的检测方法就是打开浏览器，输入：<br />
+http://localhost 或者 http://127.0.0.1 <br />
 如果能显示以下图片则表示IIS已经正常工作了：
+
 ![](http://upload-images.jianshu.io/upload_images/5966555-b517d90aa012effe.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 #### 三、安装.Net Framework（以Win7为例）
