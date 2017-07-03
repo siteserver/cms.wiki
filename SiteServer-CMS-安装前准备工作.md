@@ -57,7 +57,7 @@ IIS是Internet Information Services的缩写，意为互联网信息服务，是
 
 ![](http://upload-images.jianshu.io/upload_images/5966555-18b8426212f58374.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240) 
 
-![](http://upload-images.jianshu.io/upload_images/5966555-8cc6962a958d6ac1.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://upload-images.jianshu.io/upload_images/5966555-c30d89c510b7f4ab.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 如果看到以上图标，表示IIS安装成功了。
 
