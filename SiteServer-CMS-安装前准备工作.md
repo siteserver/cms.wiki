@@ -35,21 +35,21 @@ IIS是Internet Information Services的缩写，意为互联网信息服务，是
 
 2、然后在程序和功能下面，点击打开和关闭windows功能。
 
-![](http://upload-images.jianshu.io/upload_images/5966555-e7ba36f5c2c0c11a.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/18732744.jpg)
 
 3、进入Windows功能窗口，然后看到internet信息服务选项，然后按照图中设置即可。
 
-![](http://upload-images.jianshu.io/upload_images/5966555-e85dfa71eb183f7e.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/94956087.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-253cd9e2bfe08017.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/4593517.jpg)
 
-![](http://upload-images.jianshu.io/upload_images/5966555-fdd1961797fe33e6.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/25298117.jpg)
 
 注意：打√的选项下面为全选，方圈的下面按照图中打√的选择即可。
 
 4、然后确定，会进入系统安装设置，此时可能需要等待两三分钟的样子。
 
-![](http://upload-images.jianshu.io/upload_images/5966555-7e3537085748d4e2.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/85481575.jpg)
 
 5、再打开控制面板---系统和安全---管理工具。
 
