@@ -57,7 +57,7 @@ IIS是Internet Information Services的缩写，意为互联网信息服务，是
 
 ![](http://upload-images.jianshu.io/upload_images/5966555-18b8426212f58374.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240) <br />
 
-![](http://upload-images.jianshu.io/upload_images/5966555-79ed42256f6b88d6.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240) <br />
+![](http://upload-images.jianshu.io/upload_images/5966555-00f2852444be8017.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)<br />
 
 如果看到以上图标，表示IIS安装成功了。
 
@@ -73,45 +73,61 @@ http://localhost 或者 http://127.0.0.1 <br />
 
 Microsoft .NET Framework是用于Windows的新托管代码编程模型。它将强大的功能与新技术结合起来，用于构建具有视觉上引人注目的用户体验的应用程序，实现跨技术边界的无缝通信，并且能支持各种业务流程。
 
-1、下载.Net Framework4.5.2安装包：
-微软官方下载地址为：https://www.microsoft.com/zh-CN/download/details.aspx?id=42642
+1、下载.Net Framework4.5.2安装包：<br />
+
+微软官方下载地址为：<br />
+https://www.microsoft.com/zh-CN/download/details.aspx?id=42642 <br />
 点击此地址即可下载Net Framework4.5.2安装包。
+
 ![](http://upload-images.jianshu.io/upload_images/5966555-2c6d3e80192398f1.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 2、双击下载下来的安装包，出现如图所示界面：
+
 ![](http://upload-images.jianshu.io/upload_images/5966555-a9d90c57e14c7df5.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 然后选择“我已阅读并接受许可条款后，点击“安装”，出现如下界面：
+
 ![](http://upload-images.jianshu.io/upload_images/5966555-0457c1350b7b7eae.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 直至出现如下界面，表示完成安装：
+
 ![](http://upload-images.jianshu.io/upload_images/5966555-c58b216aed55fbd7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 3、重启机器
 
 在上一步单击“完成”后，有些电脑会出现下图提示：
+
 ![](http://upload-images.jianshu.io/upload_images/5966555-d1a4fb65964bc95c.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 选择“立即重新启动”。如果没有出现上一步骤中的提示，那么就无需重启。
 
 4、检查是否安装成功
 
-打开【资源管理器】，在地址栏输入【C:\Windows\Microsoft.NET\Framework】
+打开【资源管理器】，在地址栏输入：<br />
+` C:\Windows\Microsoft.NET\Framework `
+
 ![](http://upload-images.jianshu.io/upload_images/5966555-6dcbf0020922901e.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 在文件夹下可以看到多个文件夹，最高版本号就是当前Net Framework版本，如下图所示：
+
 ![](http://upload-images.jianshu.io/upload_images/5966555-52c124ed0302db58.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 注意：只要是V4.0出现了，表示安装成功了。
 
 5、IIS和.NET Framework安装顺序问题
 
-如果是先安装IIS，再安装.NET Framework，系统可以正常解析.aspx页面；
-但是，如果是先安装了.NET Framework，再安装IIS，则会由于相关的IIS组件没有得到.NET的更新，而导致无法正常解析.aspx页面。解决办法如下：
+如果是先安装IIS，再安装.NET Framework，系统可以正常解析.aspx页面。
+但是，如果是先安装了.NET Framework，再安装IIS，则会由于相关的IIS组件没有得到.NET的更新，而导致无法正常解析.aspx页面。
+
+解决办法如下：<br />
 点击“开始”按钮，看到下面有个文本输入框:
+
 ![](http://upload-images.jianshu.io/upload_images/5966555-b365b285167a9a3c.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-在文本输入框中输入：CMD，再回车，则出现：
+在文本输入框中输入：
+` CMD `
+再回车，则出现：
+
 ![](http://upload-images.jianshu.io/upload_images/5966555-a864b40666648a33.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 在上图命令行窗口中输入：
