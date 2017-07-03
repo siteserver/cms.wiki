@@ -53,11 +53,11 @@ IIS是Internet Information Services的缩写，意为互联网信息服务，是
 
 5、再打开控制面板---系统和安全---管理工具。
 
-![](http://upload-images.jianshu.io/upload_images/5966555-18b8426212f58374.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240) 
+![](http://osiu19fm4.bkt.clouddn.com/1.png) 
 
-![](http://upload-images.jianshu.io/upload_images/5966555-18b8426212f58374.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240) 
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/23098924.jpg) 
 
-![](http://upload-images.jianshu.io/upload_images/5966555-7a441d3333edf78b.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/76843605.jpg)
 
 如果看到以上图标，表示IIS安装成功了。
 
@@ -69,7 +69,7 @@ IIS是Internet Information Services的缩写，意为互联网信息服务，是
 ` http://127.0.0.1 ` <br />
 如果能显示以下图片则表示IIS已经正常工作了：
 
-![](http://upload-images.jianshu.io/upload_images/5966555-b517d90aa012effe.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/40209347.jpg)
 
 #### 三、安装.Net Framework（以Win7为例）
 
@@ -81,25 +81,25 @@ Microsoft .NET Framework是用于Windows的新托管代码编程模型。它将�
 https://www.microsoft.com/zh-CN/download/details.aspx?id=42642 <br />
 点击此地址即可下载Net Framework4.5.2安装包。
 
-![](http://upload-images.jianshu.io/upload_images/5966555-2c6d3e80192398f1.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/93936088.jpg)
 
 2、双击下载下来的安装包，出现如图所示界面：
 
-![](http://upload-images.jianshu.io/upload_images/5966555-a9d90c57e14c7df5.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/42023178.jpg)
 
 然后选择“我已阅读并接受许可条款后，点击“安装”，出现如下界面：
 
-![](http://upload-images.jianshu.io/upload_images/5966555-0457c1350b7b7eae.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/49791659.jpg)
 
 直至出现如下界面，表示完成安装：
 
-![](http://upload-images.jianshu.io/upload_images/5966555-c58b216aed55fbd7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/80866247.jpg)
 
 3、重启机器
 
 在上一步单击“完成”后，有些电脑会出现下图提示：
 
-![](http://upload-images.jianshu.io/upload_images/5966555-d1a4fb65964bc95c.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/29355616.jpg)
 
 选择“立即重新启动”。如果没有出现上一步骤中的提示，那么就无需重启。
 
@@ -108,11 +108,11 @@ https://www.microsoft.com/zh-CN/download/details.aspx?id=42642 <br />
 打开【资源管理器】，在地址栏输入：<br />
 ` C:\Windows\Microsoft.NET\Framework `
 
-![](http://upload-images.jianshu.io/upload_images/5966555-6dcbf0020922901e.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/83467701.jpg)
 
 在文件夹下可以看到多个文件夹，最高版本号就是当前Net Framework版本，如下图所示：
 
-![](http://upload-images.jianshu.io/upload_images/5966555-52c124ed0302db58.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/61971934.jpg)
 
 注意：只要是V4.0出现了，表示安装成功了。
 
@@ -125,13 +125,13 @@ https://www.microsoft.com/zh-CN/download/details.aspx?id=42642 <br />
 
 点击“开始”按钮，看到下面有个文本输入框:
 
-![](http://upload-images.jianshu.io/upload_images/5966555-b365b285167a9a3c.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/80659974.jpg)
 
 在文本输入框中输入：<br />
 ` CMD ` <br />
 再回车，则出现：
 
-![](http://upload-images.jianshu.io/upload_images/5966555-a864b40666648a33.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-4/77961776.jpg)
 
 在上图命令行窗口中输入：<br />
 `    cd C:\Windows\Microsoft.NET\Framework\v4.0.30319 ` <br />
