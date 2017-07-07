@@ -40,41 +40,41 @@
     * [模板制作实例：投票] 
 
 **设置 SiteServer CMS**
-* [站点配置管理](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-* [内容管理设置](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-* [评论管理设置](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-* [跨站转发设置](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-* [站点属性设置](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-* [内容模型管理](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-* [联动字段管理](https://github.com/siteserver/cms/wiki/getting-started-submission)
-* [内容字段管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-* [栏目字段管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-* [栏目组管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-* [内容组管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-* [内容标签管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-* [上传设置](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-* [页面生成设置](https://github.com/siteserver/cms/wiki/getting-started-submission)  
-* [页面命名规则](https://github.com/siteserver/cms/wiki/getting-started-submission)  
-* [页面生成触发器](https://github.com/siteserver/cms/wiki/getting-started-submission)  
-* [定时任务管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-* [短信服务商管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-* [敏感词管理](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-* [后台访问限制](https://github.com/siteserver/cms/wiki/getting-started-submission)  
-* [日志阈值设置](https://github.com/siteserver/cms/wiki/getting-started-submission) 
-* [管理员相关设置](https://github.com/siteserver/cms/wiki/getting-started-submission)  
-* [用户相关设置](https://github.com/siteserver/cms/wiki/getting-started-submission)    
+* [站点配置管理]
+* [内容管理设置]
+* [评论管理设置]
+* [跨站转发设置]
+* [站点属性设置]
+* [内容模型管理]
+* [联动字段管理]
+* [内容字段管理]
+* [栏目字段管理]
+* [栏目组管理]
+* [内容组管理]
+* [内容标签管理]
+* [上传设置]
+* [页面生成设置]
+* [页面命名规则] 
+* [页面生成触发器]
+* [定时任务管理]
+* [短信服务商管理]
+* [敏感词管理]
+* [后台访问限制]
+* [日志阈值设置]
+* [管理员相关设置]
+* [用户相关设置]   
 
-**SiteServer CMS 工具箱**
-* [SiteServer CMS 提交表单](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-* [SiteServer CMS 信息采集](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-* [SiteServer CMS 广告管理](https://github.com/siteserver/cms/wiki/getting-started-submission)
-* [SiteServer CMS 流量统计](https://github.com/siteserver/cms/wiki/getting-started-submission)
-* [SiteServer CMS 站内链接](https://github.com/siteserver/cms/wiki/getting-started-submission)
-* [SiteServer CMS 数据备份](https://github.com/siteserver/cms/wiki/getting-started-submission)
-* [SiteServer CMS 用户中心](https://github.com/siteserver/cms/wiki/getting-started-submission)
-* [SiteServer CMS 实用工具](https://github.com/siteserver/cms/wiki/getting-started-submission)
-* [SiteServer CMS 统计分析](https://github.com/siteserver/cms/wiki/getting-started-submission)
-* [SiteServer CMS 服务组件](https://github.com/siteserver/cms/wiki/getting-started-submission)  
+**SiteServer CMS 官方插件**
+* [SiteServer CMS 提交表单]
+* [SiteServer CMS 信息采集]
+* [SiteServer CMS 广告管理]
+* [SiteServer CMS 流量统计]
+* [SiteServer CMS 站内链接]
+* [SiteServer CMS 数据备份]
+* [SiteServer CMS 用户中心]
+* [SiteServer CMS 实用工具]
+* [SiteServer CMS 统计分析]
+* [SiteServer CMS 服务组件]
 
 **插件开发**
 * 插件开发入门
