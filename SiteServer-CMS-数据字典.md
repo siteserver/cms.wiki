@@ -45,9 +45,9 @@ SiteServer CMS 5.0 数据字典将以MySQL数据库为准进行说明，SQLServe
 |ContentModelId|VARCHAR(50)|YES|内容模型ID|
 |ParentId|INT|YES|父节点ID|
 |ParentsPath|NATIONAL VARCHAR(255)|YES|本栏目的所有父级栏目的ID号，以,分隔。如3,5,7指此栏目的上一级ChannelID为7，上两级ChannelID为5，上三级ChannelID为3|
-|ParentsCount|INT|YES|此栏目在所有父级栏目的数目，值为3指有三个父级栏目|
-|ChildrenCount|INT|YES|指此栏目所有的子栏目的数目|
-|IsLastNode|VARCHAR(18)|YES|是否是栏目数的最后一个节点|
+|ParentsCount|INT|YES|此栏目所有父级栏目的数目，值为3指有三个父级栏目|
+|ChildrenCount|INT|YES|指此栏目所有子栏目的数目|
+|IsLastNode|VARCHAR(18)|YES|是否是栏目树的最后一个节点|
 |NodeIndexName|NATIONAL VARCHAR(255)|YES|栏目索引，栏目的唯一标识，可以为空|
 |NodeGroupNameCollection|NATIONAL VARCHAR(255)|YES|栏目组，多个栏目组以,分割|
 |Taxis|INT|YES|排序|
@@ -62,8 +62,8 @@ SiteServer CMS 5.0 数据字典将以MySQL数据库为准进行说明，SQLServe
 |LinkType|VARCHAR(200)|YES|栏目链接类型|
 |ChannelTemplateId|INT|YES|栏目模板Id|
 |ContentTemplateId|INT|YES|内容模板Id|
-|Keywords|NATIONAL VARCHAR(255)|YES|关键字列表|
-|Description|NATIONAL VARCHAR(255)|YES|页面描述|
+|Keywords|NATIONAL|VARCHAR(255)|YES|关键字列表|
+|Description|NATIONAL|VARCHAR(255)|YES|页面描述|
 |ExtendValues|LONGTEXT|YES|存储栏目其他属性|
 
 #### 4、站点表：siteserver_PublishmentSystem
