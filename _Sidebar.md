@@ -1,12 +1,12 @@
 **新手入门**
 * [SiteServer CMS 能做什么](https://github.com/siteserver/cms/wiki/SiteServer-CMS-能做什么)
-* [SiteServer CMS 如何开始](https://github.com/siteserver/cms/wiki/getting-started-how-start)
+* [SiteServer CMS 如何开始]
 * [SiteServer CMS 术语大全](https://github.com/siteserver/cms/wiki/SiteServer-CMS-术语大全)  
-* [SiteServer CMS 运行环境要求](https://github.com/siteserver/cms/wiki/SiteServer-CMS-运行环境要求)
+* [SiteServer CMS 运行环境要求]
 * [SiteServer CMS 安装前准备工作](https://github.com/siteserver/cms/wiki/SiteServer-CMS-安装前准备工作)
-* [安装 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-install)
-* [升级 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-upgrade)
-* [开始使用 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
+* [安装 SiteServer CMS]
+* [升级 SiteServer CMS]
+* [开始使用 SiteServer CMS]
 * [SiteServer CMS 常见问题](https://github.com/siteserver/cms/wiki/SiteServer-CMS-常见问题)
 * [SiteServer CMS 官方资源](https://github.com/siteserver/cms/wiki/SiteServer-CMS-官方资源)
 
