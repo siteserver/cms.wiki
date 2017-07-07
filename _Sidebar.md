@@ -7,7 +7,7 @@
 * [安装 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-install)
 * [升级 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-upgrade)
 * [开始使用 SiteServer CMS](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
-* [常见问题](https://github.com/siteserver/cms/wiki/getting-started-first-steps)
+* [SiteServer CMS 常见问题](https://github.com/siteserver/cms/wiki/SiteServer-CMS-常见问题)
 * [SiteServer CMS 官方资源](https://github.com/siteserver/cms/wiki/SiteServer-CMS-官方资源)
 
 **内容发布与管理**
