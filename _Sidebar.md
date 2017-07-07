@@ -78,21 +78,20 @@
 
 **插件开发**
 * 插件开发入门
-    * [什么是插件](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-    * [如何使用插件](https://github.com/siteserver/cms/wiki/getting-started-skill-one)
-    * [插件开发环境准备](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-    * [从零开始创建一个插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+    * [什么是插件]
+    * [如何使用插件]
+    * [插件开发环境准备]
+    * [从零开始创建一个插件]
 * 插件进阶
-    * [创建/升级插件表结构](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+    * [创建/升级插件表结构]
 * 插件API参考
 * 插件开发实例
-    * [OSS插件开发实例](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
-    * [投票插件开发实例](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+    * [OSS插件开发实例]
+    * [投票插件开发实例]
 
 **源码及二次开发**
-* [SiteServer CMS 数据字典](https://github.com/siteserver/cms/wiki/dev-data-dictionary)
-* [SiteServer CMS 源码入门](https://github.com/siteserver/cms/wiki/dev-introduction-to-the-source-code.html)
-* [如何开发自己的插件](https://github.com/siteserver/cms/wiki/getting-started-audit-authority)
+* [SiteServer CMS 数据字典](https://github.com/siteserver/cms/wiki/SiteServer-CMS-数据字典)
+* [SiteServer CMS 源码入门]
 
 **参与贡献**
 * [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
