@@ -1,4 +1,4 @@
-#### 1、SiteServer CMS 是什么？
+#### 一、SiteServer CMS 是什么？
 
 + SiteServer CMS 是中国.NET平台下最强大的企业级开源CMS内容管理系统和网站群系统，能够以最低的成本、最少的人力投入在最短的时间内架设一个功能齐全、性能优异、规模庞大并易于维护的网站平台。
 
@@ -8,7 +8,7 @@
 
 + SiteServer CMS 是一款真正的**内容**管理系统，不仅仅是一款新闻发布系统，就好比WordPress不仅仅是一款博客系统一样。SiteServer CMS 的定位是管理一切可结构化的数据，比如新闻、商品、人员、资产等一切可结构化的信息和数据都可以通过SiteServer CMS 进行管理。
 
-#### 2、SiteServer CMS 能做什么？
+#### 二、SiteServer CMS 能做什么？
 
 正因为SiteServer CMS 具备以上这些特性，使得其有着极其广泛的应用场景。
 
@@ -20,9 +20,9 @@
 
 下面举例说明SiteServer CMS 典型应用场景，以便大家更充分了解SiteServer CMS 能做些什么。
 
-#### 3、SiteServer CMS 典型应用场景
+#### 三、SiteServer CMS 典型应用场景
 
-#### 典型应用场景一：个人站、企业官网
+##### 1、典型应用场景一：个人站、企业官网
 
 ![](http://osiu19fm4.bkt.clouddn.com/17-7-4/53689091.jpg)
 
