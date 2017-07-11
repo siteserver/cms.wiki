@@ -170,5 +170,28 @@ E:\www\demo\SiteFiles\BackupFiles\cms\2017-07\Site_cms_2017-07-10-23-16.zip<br /
 
 ![](http://osiu19fm4.bkt.clouddn.com/17-7-11/82278396.jpg)
 
+这时如果想实现SiteServer CMS系统的数据备份中的整站备份，则选择全部文件，否则可以备份指定文件，如下图所示：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-11/32616551.jpg)
+
+如果选择指定文件备份，则可以进一步指定具体文件，如下图所示：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-11/89193177.jpg)
+
+这时如果想实现SiteServer CMS系统的数据备份中的模板备份，则可以只选择模板文件进行备份；<br />
+如果想实现文件备份，则可以选择所有站点的模板文件和页面文件进行备份；<br />
+然后点击下一步：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-11/99735876.jpg)
+
+这里还可以实现SiteServer CMS系统的数据备份中的栏目及内容备份，甚至还可以指定部分栏目的数据进行备份，如下图所示：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-11/75437926.jpg)
+
+在连续点击几次下一步之后就会出现如下图所示界面，表示站点模板保存成功，也即备份成功：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-11/31789932.jpg)
+
+
 
 #### 六、通过第三方系统进行备份与恢复
