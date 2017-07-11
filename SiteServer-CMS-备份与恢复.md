@@ -162,5 +162,13 @@ E:\www\demo\SiteFiles\BackupFiles\cms\2017-07\Site_cms_2017-07-10-23-16.zip<br /
 
 #### 1、保存站点模板---备份
 
+在：系统管理-->系统站点管理-->系统站点管理界面中点“保存为站点模板”：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-11/94916944.jpg)
+
+填写完相应参数后点下一步：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-11/82278396.jpg)
+
 
 #### 六、通过第三方系统进行备份与恢复
