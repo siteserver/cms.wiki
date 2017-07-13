@@ -34,7 +34,7 @@ SiteServer CMS 备份与恢复主要有三种方案：
 
 更详细的介绍请参考：http://bbs.siteserver.cn/t/siteserver-cms/1112/2
 
-#### 6、Visual Studio 源码调试时登录后台报值不能为null错误
+#### 6、Visual Studio 源码调试时无法登录后台怎么办？
 
 用Visual Studio进行源码调试，程序正常运行后，用正常的帐号和密码登录后台报错：<br />
 值不能为 null。参数名: key
@@ -47,7 +47,7 @@ SiteServer CMS 备份与恢复主要有三种方案：
 或者在web.config中的appSettings节点添加 <br />
 `<add key="PageInspector:ServerCodeMappingSupport" value="Disabled" />`
 
-#### 7、上传文件太大报404错误或上传没反应
+#### 7、上传文件太大报404错误或上传没反应怎么解决？
 
 有时上传文件太大会导致出现404错误或者点击完上传按钮没有反应，解决方法是SiteServer CMS系统根目录下的web.config配置一下上传文件大小限制：
 
@@ -60,8 +60,16 @@ SiteServer CMS 备份与恢复主要有三种方案：
 `   </security>` <br />
 `</system.webServer>` <br />
 
-#### 8、系统突然跳到安装界面
+#### 8、系统突然跳到安装界面是怎么回事？
 
 系统正常运行一段时间后，有时会突然跳到安装界面提示进行重新安装（其实已经安装）。
 
 这种情况一般都是数据库出现了问题，检查数据库能否正常连接。比如数据库服务器是否正常开启并能正常连接、数据库软件服务是否正常运行、连接数据库的帐号和密码是否被修改等。
+
+#### 9、忘记管理员帐号密码了怎么办？
+
+打开数据库bairong_Administrator表，把Password字段改成明文密码，把PasswordFormat字段值改成Clear，如下图所示：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-13/47920685.jpg)
+
+保存好刚才的修改，然后再通过浏览器打开登录后台，输入用户名和刚才的明文密码即可进入后台了。
