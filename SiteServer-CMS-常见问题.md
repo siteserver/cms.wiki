@@ -40,9 +40,22 @@ SiteServer CMS 备份与恢复主要有三种方案：
 值不能为 null。参数名: key
 
 解决方法：<br />
-C:\Windows\Microsoft.NET\Framework\v4.0.30319\Config\web.config <br />
+`C:\Windows\Microsoft.NET\Framework\v4.0.30319\Config\web.config ` <br />
 删除 <br />
-\<add assembly="Microsoft.VisualStudio.Web.PageInspector.Loader, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+`<add assembly="Microsoft.VisualStudio.Web.PageInspector.Loader, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />`
 
 或者在web.config中的appSettings节点添加 <br />
-\<add key="PageInspector:ServerCodeMappingSupport" value="Disabled" />
+`<add key="PageInspector:ServerCodeMappingSupport" value="Disabled" />`
+
+#### 7、上传文件太大报404错误或上传没反应
+
+有时上传文件太大会导致出现404错误或者点击完上传按钮没有反应，解决方法是SiteServer CMS系统根目录下的web.config配置一下上传文件大小限制：
+
+`<system.webServer>`  <br />
+`   <security>` <br />
+`     <requestFiltering >` <br />
+`        <!--上传文件限制-->` <br />
+`        <requestLimits maxAllowedContentLength="2147483647" ></requestLimits>` <br />
+`     </requestFiltering>` <br />
+`   </security>` <br />
+`</system.webServer>` <br />
