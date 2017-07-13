@@ -90,7 +90,7 @@ SiteServer CMS 支持大部分常见内容模型的编辑与发布，包括文�
 
 ##### 6、典型应用场景六：各种基于SiteServer CMS 进行二次开发
 
-![](http://osiu19fm4.bkt.clouddn.com/17-7-4/94002658.jpg)
+![](http://docs.siteserver.cn/upload/images/2017/7/13165118579.jpg)
 
 SiteServer CMS 系统设计灵活，留有体系化的二次开发接口，可通过接口定制出各种特殊的功能，适应未来拓展的各种需要。通过独创的stl:sqlContents等标签语言来支持在系统内展示第三方系统的内容，同时还提供标准的API接口供第三方系统向SiteServer CMS 系统获取或写入内容，实现多系统资源整合。不仅仅如此，SiteServer CMS 系统通过后台可以对系统菜单进行扩展，二次开发工程师可以通过添加菜单的方式为SiteServer CMS 添加新的功能菜单。
 
