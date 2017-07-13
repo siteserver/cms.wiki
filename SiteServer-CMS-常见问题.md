@@ -26,3 +26,10 @@
 更详细的介绍请参考：http://docs.siteserver.cn/getting-started/what-can-do.html
 
 #### 5、如何备份和恢复站点数据？
+
+SiteServer CMS 备份与恢复主要有三种方案：
++ 通过系统自带的数据备份与恢复功能；
++ 通过系统的站点模板功能来备份与恢复；
++ 通过第三方系统进行备份与恢复；
+
+更详细的介绍请参考：https://github.com/siteserver/cms/wiki/SiteServer-CMS-%E5%A4%87%E4%BB%BD%E4%B8%8E%E6%81%A2%E5%A4%8D
