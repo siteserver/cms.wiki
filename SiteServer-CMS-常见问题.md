@@ -25,7 +25,16 @@
 
 更详细的介绍请参考：http://docs.siteserver.cn/getting-started/what-can-do.html
 
-#### 5、如何备份和恢复站点数据？
+#### 5、安装SiteServer CMS系统需要准备什么样的服务器环境？
+
+只要一台能正常开机的操作系统是Win7及后续版本的电脑即可。在这个电脑上安装好以下三个软件：
+1、安装IIS（IIS6.0及以后版本）；
+2、安装.Net Framework（.Net Framework 4.5.2及以后版本）；
+3、安装数据库软件（Sql Server 或 MySql，无版本要求）；
+
+这样就可以开始安装SiteServer CMS系统了。
+
+#### 6、如何备份和恢复站点数据？
 
 SiteServer CMS 备份与恢复主要有三种方案：
 + 通过系统自带的数据备份与恢复功能；
@@ -34,7 +43,7 @@ SiteServer CMS 备份与恢复主要有三种方案：
 
 更详细的介绍请参考：http://bbs.siteserver.cn/t/siteserver-cms/1112/2
 
-#### 6、Visual Studio 源码调试时无法登录后台怎么办？
+#### 7、Visual Studio 源码调试时无法登录后台怎么办？
 
 用Visual Studio进行源码调试，程序正常运行后，用正常的帐号和密码登录后台报错：<br />
 值不能为 null。参数名: key
@@ -47,7 +56,7 @@ SiteServer CMS 备份与恢复主要有三种方案：
 或者在web.config中的appSettings节点添加 <br />
 `<add key="PageInspector:ServerCodeMappingSupport" value="Disabled" />`
 
-#### 7、上传文件太大报404错误或上传没反应怎么解决？
+#### 8、上传文件太大报404错误或上传没反应怎么解决？
 
 有时上传文件太大会导致出现404错误或者点击完上传按钮没有反应，解决方法是SiteServer CMS系统根目录下的web.config配置一下上传文件大小限制：
 
@@ -60,13 +69,13 @@ SiteServer CMS 备份与恢复主要有三种方案：
 `   </security>` <br />
 `</system.webServer>` <br />
 
-#### 8、系统突然跳到安装界面是怎么回事？
+#### 9、系统突然跳到安装界面是怎么回事？
 
 系统正常运行一段时间后，有时会突然跳到安装界面提示进行重新安装（其实已经安装）。
 
 这种情况一般都是数据库出现了问题，检查数据库能否正常连接。比如数据库服务器是否正常开启并能正常连接、数据库软件服务是否正常运行、连接数据库的帐号和密码是否被修改等。
 
-#### 9、忘记管理员帐号密码了怎么办？
+#### 10、忘记管理员帐号密码了怎么办？
 
 打开数据库bairong_Administrator表，把Password字段改成明文密码，把PasswordFormat字段值改成Clear，如下图所示：
 
