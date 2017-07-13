@@ -57,7 +57,7 @@ SiteServer CMS 支持大部分常见内容模型的编辑与发布，包括文�
 
 ##### 4、典型应用场景四：各类教育机构网站群
 
-![](http://osiu19fm4.bkt.clouddn.com/17-7-4/50004919.jpg)
+![](http://docs.siteserver.cn/upload/images/2017/7/13165038211.jpg)
 
 这也是得益于SiteServer CMS 系统很久以来坚持的和各类教育机构保持良好的互动合作关系，比如举办多年的模板大赛就有很多院校的积极参与，还有SiteServer CMS 官方大力支持学校开办SiteServer CMS 系列课程、协助出教程等等。正因为SiteServer CMS 和各类教育机构有着这么密切的合作关系，使得SiteServer CMS 非常了解各类教育机构的实际需求，从而不断改进和创新产品以便适合各类教育机构使用。
 
