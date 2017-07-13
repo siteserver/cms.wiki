@@ -33,3 +33,16 @@ SiteServer CMS 备份与恢复主要有三种方案：
 + 通过第三方系统进行备份与恢复；
 
 更详细的介绍请参考：http://bbs.siteserver.cn/t/siteserver-cms/1112/2
+
+#### 6、Visual Studio 源码调试时登录后台报值不能为null错误
+
+用Visual Studio进行源码调试，程序正常运行后，用正常的帐号和密码登录后台报错：<br />
+值不能为 null。参数名: key
+
+解决方法：<br />
+C:\Windows\Microsoft.NET\Framework\v4.0.30319\Config\web.config <br />
+删除 <br />
+<add assembly="Microsoft.VisualStudio.Web.PageInspector.Loader, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+
+或者在web.config中的appSettings节点添加 <br />
+<add key="PageInspector:ServerCodeMappingSupport" value="Disabled" />
