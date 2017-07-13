@@ -56,7 +56,7 @@ SiteServer CMS 备份与恢复主要有三种方案：
 或者在web.config中的appSettings节点添加 <br />
 `<add key="PageInspector:ServerCodeMappingSupport" value="Disabled" />`
 
-#### 8、上传文件太大报404错误或上传没反应怎么解决？
+#### 8、如何上传大文件？
 
 有时上传文件太大会导致出现404错误或者点击完上传按钮没有反应，解决方法是SiteServer CMS系统根目录下的web.config配置一下上传文件大小限制：
 
