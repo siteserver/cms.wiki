@@ -32,4 +32,4 @@ SiteServer CMS 备份与恢复主要有三种方案：
 + 通过系统的站点模板功能来备份与恢复；
 + 通过第三方系统进行备份与恢复；
 
-更详细的介绍请参考：https://github.com/siteserver/cms/wiki/SiteServer-CMS-%E5%A4%87%E4%BB%BD%E4%B8%8E%E6%81%A2%E5%A4%8D
+更详细的介绍请参考：http://bbs.siteserver.cn/t/siteserver-cms/1112/2
