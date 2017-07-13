@@ -42,7 +42,7 @@ SiteServer CMS 备份与恢复主要有三种方案：
 解决方法：<br />
 C:\Windows\Microsoft.NET\Framework\v4.0.30319\Config\web.config <br />
 删除 <br />
-<add assembly="Microsoft.VisualStudio.Web.PageInspector.Loader, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+\<add assembly="Microsoft.VisualStudio.Web.PageInspector.Loader, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
 
 或者在web.config中的appSettings节点添加 <br />
-<add key="PageInspector:ServerCodeMappingSupport" value="Disabled" />
+\<add key="PageInspector:ServerCodeMappingSupport" value="Disabled" />
