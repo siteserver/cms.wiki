@@ -7,7 +7,7 @@
 * [安装 SiteServer CMS]
 * [升级 SiteServer CMS]
 * [SiteServer CMS 备份与恢复](https://github.com/siteserver/cms/wiki/SiteServer-CMS-备份与恢复)
-* [用SiteServer CMS 创建第一个站点](https://github.com/siteserver/cms/wiki/用SiteServer-CMS-创建第一个站点)
+* [用SiteServer CMS创建第一个网站](https://github.com/siteserver/cms/wiki/用SiteServer-CMS-创建第一个网站)
 * [SiteServer CMS 常见问题](https://github.com/siteserver/cms/wiki/SiteServer-CMS-常见问题)
 * [SiteServer CMS 官方资源](https://github.com/siteserver/cms/wiki/SiteServer-CMS-官方资源)
 
