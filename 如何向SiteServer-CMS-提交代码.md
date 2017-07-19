@@ -4,7 +4,11 @@ SiteServer CMS宣布彻底开放源代码并融入开源社区，让开发人员
 + 有一个Github帐号，如果没有可以到这注册：https://github.com/join
 + 本机已经安装了Git，如果没有可以到这下载：https://git-scm.com/downloads
 
-以上工作都准备好之后，就可以开始以下的操作流程了。
+以上工作都准备好之后，就可以开始以下的操作流程了。向SiteServer CMS 官方提交代码的整体流程如下图所示：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-19/15828089.jpg)
+
+后面分三大部分详细讲解。
 
 #### 1、Fork SiteServer CMS 项目
 
