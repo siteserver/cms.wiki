@@ -91,11 +91,10 @@
     * [投票插件开发实例]
 
 **源码及二次开发**
-* [SiteServer CMS 数据字典](https://github.com/siteserver/cms/wiki/SiteServer-CMS-数据字典)
-* [如何向SiteServer CMS 贡献代码](https://github.com/siteserver/cms/wiki/如何向SiteServer-CMS-贡献代码)
+* [SiteServer CMS 数据字典](https://github.com/siteserver/cms/wiki/SiteServer-CMS-数据字典) 
 * [SiteServer CMS 源码入门]
 
 **参与贡献**
-* [如何参与贡献](https://github.com/siteserver/cms/wiki/how-to-contribute)
+* [如何参与贡献](https://github.com/siteserver/cms/wiki/如何参与贡献)
 * [提交bug和建议](https://github.com/siteserver/cms/wiki/submitting-bugs-and-suggestions)
 * [路线图](https://github.com/siteserver/cms/wiki/roadmap) 
