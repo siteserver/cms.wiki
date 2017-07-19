@@ -6,8 +6,8 @@
 * [SiteServer CMS 安装前准备工作](https://github.com/siteserver/cms/wiki/SiteServer-CMS-安装前准备工作)
 * [安装 SiteServer CMS]
 * [升级 SiteServer CMS]
-* [SiteServer CMS 备份与恢复](https://github.com/siteserver/cms/wiki/SiteServer-CMS-备份与恢复)
 * [SiteServer CMS 创建第一个站](https://github.com/siteserver/cms/wiki/用SiteServer-CMS-创建第一个网站)
+* [SiteServer CMS 备份与恢复](https://github.com/siteserver/cms/wiki/SiteServer-CMS-备份与恢复)
 * [SiteServer CMS 常见问题](https://github.com/siteserver/cms/wiki/SiteServer-CMS-常见问题)
 * [SiteServer CMS 官方资源](https://github.com/siteserver/cms/wiki/SiteServer-CMS-官方资源)
 
