@@ -18,13 +18,15 @@ SiteServer CMS宣布彻底开放源代码并融入开源社区，让开发人员
 
 ![](http://osiu19fm4.bkt.clouddn.com/17-7-19/2520933.jpg) 
 
-点击上图中右上角红框位置的 “Fork” 按钮即可完成项目的Fork工作了。为了更好的推广SiteServer CMS项目，可以点击“Fork” 按钮前面的五星按钮给项目一个星级评价。
+点击上图中右上角红框位置的 “Fork” 按钮即可完成项目的Fork工作了。<br />
+**为了更好的推广SiteServer CMS项目，可以点击“Fork” 按钮前面的五星按钮给项目一个星级评价。**
 
 在自己的Github主页上就可以看到Fork过来的项目了，如下图所示：
 
 ![](http://osiu19fm4.bkt.clouddn.com/17-7-19/42121505.jpg)
 
-项目地址也由：`https://github.com/siteserver/cms` 变成了： `https://github.com/yourname/cms`。
+项目地址也由：`https://github.com/siteserver/cms` <br />
+变成了： `https://github.com/yourname/cms`。
 
 #### 2、Clone 项目到本地
 
