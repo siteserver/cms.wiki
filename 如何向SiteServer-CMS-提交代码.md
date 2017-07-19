@@ -36,7 +36,7 @@ Clone项目的具体步骤是这样的：
 
 其中 yourname 是指Github上的帐号，password是帐号登录的密码，这样方便以后提交代码时再次输入帐号密码的繁琐工作了。如果看到类似以下结果，表示项目clone成功。
 
-![](http://osiu19fm4.bkt.clouddn.com/17-7-19/67639150.jpg)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-19/32649337.jpg)
 
 在打开本地 `e:/siteserver` 文件夹应该能看到一个cms文件夹，打开此文件夹进去看到如下图所示内容：
 
