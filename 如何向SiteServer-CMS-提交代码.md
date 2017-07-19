@@ -1,4 +1,4 @@
-SiteServer CMS宣布彻底开放源代码并融入开源社区，让开发人员可以更轻松地集成与定制系统。遵循GPL 开源许可，将所有源代码在 GitHub 上托管并开源（https://github.com/siteserver/cms）。你可以查看代码、建立自己的代码分支并且重新使用它，也可以加入SiteServer CMS开源团队，共同维护并完善产品。
+SiteServer CMS宣布彻底开放源代码并融入开源社区，让开发人员可以更轻松地集成与定制系统。遵循GPL 开源许可，将所有源代码在 GitHub 上托管并开源（https://github.com/siteserver/cms） 。你可以查看代码、建立自己的代码分支并且重新使用它，也可以加入SiteServer CMS开源团队，共同维护并完善产品。
 
 本文旨在说明如何向官方提交自己修改过的代码。在继续下面的操作之前，必须具备以下条件：
 + 有一个Github帐号，如果没有可以到这注册：https://github.com/join
