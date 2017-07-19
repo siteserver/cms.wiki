@@ -66,3 +66,38 @@ Clone项目的具体步骤是这样的：
 
 #### 3、修改并向官方提交代码
 
+就正如前面所说，在修改代码之前，一定要从官方库（A库）获取最新代码，并和本地库（C库）合并好。具体通过以下git命令：<br />
+`git fetch upstream dev  // 获取官方库（A库）dev 分支最新代码 `<br />
+`git merge upstream/dev  // 把upstream/dev 分支合并到本地当前分支上，这样就完成了同步，并且不会丢掉本地的修改` 
+
+如果有冲突，需要手动修复，之后就可以用visual studio 打开 `E:\siteserver\cms\source\siteserver.sln` 开始修改代码了。
+
+修改完之后通过以下git命令把本地库（C库）中修改过的代码提交到Fork库（B库）：<br />
+`git status  // 查看修改情况 `<br />
+`git commit -am 'ekun008'  // 提交修改，在这可能还需要用到其他命令git `<br />
+`git push origin master  // 向Fork库（B库）更新代码 `<br />
+具体操作结果如下图所示：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-19/60056339.jpg)
+
+至此，只是把修改好的代码提交到了Fork库中，还需要从Fork库中向官方库提交。具体方法是：
+
+通过浏览器访问Fokr库主页：https://github.com/siteserverekun/cms ,如下图所示：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-19/24948787.jpg)
+
+点击上图红框 “New pull request” 按钮，进入代码提交界面，如下图所示：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-19/40240420.jpg)
+
+在此一定要注意，必须正确选择好SiteServer CMS官方库（siteserver/cms）的 dev 分支，即上图的第一个红框部分，然后点击 “ Create new pull request” 按钮，如下图所示：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-19/39492689.jpg)
+
+填写好本次修复的主要内容之后，点击 “Create pull request” 按钮即可完成操作。
+
+此时，进到SiteServer CMS项目官方库（A库）可以查看刚才的提交：https://github.com/siteserver/cms/pulls ，如下图所示：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-19/89564184.jpg)
+
+至此，向SiteServer CMS 官方提交代码的全部过程讲解结束，欢迎大家来向官方提交代码。
