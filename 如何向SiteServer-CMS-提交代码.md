@@ -42,5 +42,31 @@ Clone项目的具体步骤是这样的：
 
 ![](http://osiu19fm4.bkt.clouddn.com/17-7-19/26248721.jpg)
 
+在上图位置，进入source文件夹，并双击siteserver.sln即可用visual studio 打开SiteServer CMS系统源代码了，如下图所示：
 
+![](http://osiu19fm4.bkt.clouddn.com/17-7-19/86871110.jpg)
 
+不要着急忙于修改代码，配置工作还没有完成。
+以后所有操作必须进到本地项目库根目录才能操作，如果是停留在e:/siteserver是无法进行任何操作的。
+通过 `cd  e:/siteserver/cms`命令进到本地项目库根目录，如下图所示：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-19/3673331.jpg)
+
+上图中有红框内容的，表示此目录是一个项目库，否则无法对项目库代码进行任何的git命令操作。
+
+然后输入： `git branch -a` 查看当前项目库所有分支，如下图所示：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-19/35802961.jpg)
+
+在上图中可以看到，总共就两个分支，一个是本地库（C库）的master分支（master），还有一个就是Fork库（B库）的master分支（remotes/origin/master）。
+
+假设我们很长一段时间没有从官方库（A库）中获取代码了，此时你还是用本地库去修改代码，能想像的到用这份代码向官方提交被拒的概率有多大？正确的做法是在修改代码之前需要从官方库中获取最新的代码后再修改。所以我们还需要让本地库和官方库建立起联系，通过git命令：<br />
+`git remote add upstream https://github.com/siteserver/cms`<br />
+`git fetch upstream dev`<br />
+执行完以上命令后，再通过git命令：<br />
+`git branch -a`  <br />
+查看当前项目库所有分支，如下图所示：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-19/92740692.jpg)
+
+#### 3、修改并向官方提交代码
