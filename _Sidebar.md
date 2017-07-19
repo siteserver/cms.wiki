@@ -92,6 +92,7 @@
 
 **源码及二次开发**
 * [SiteServer CMS 数据字典](https://github.com/siteserver/cms/wiki/SiteServer-CMS-数据字典)
+* [如何向SiteServer CMS 提交代码](https://github.com/siteserver/cms/wiki/如何向SiteServer-CMS-提交代码)
 * [SiteServer CMS 源码入门]
 
 **参与贡献**
