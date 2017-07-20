@@ -183,7 +183,7 @@ http://localhost:99/siteserver/ <br />
 
 9、展开“安全性”→“登录名”→选择要登录的帐号，通常是”SA“，右键 “属性” ；如下图所示：
 
-![](http://osiu19fm4.bkt.clouddn.com/17-7-20/27853764.jpg)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-20/60137812.jpg)
 
 在常规区域，设置好密码，如下图所示：
 
@@ -195,10 +195,10 @@ http://localhost:99/siteserver/ <br />
 
 10、右键数据库，选择“方面”，如下图所示：
 
-![](http://osiu19fm4.bkt.clouddn.com/17-7-20/78657861.jpg)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-20/60243536.jpg)
 
 在右侧的方面下拉框中选择 “服务器配置” ；将 “RemoteAccessEnabled” 属性设为“True”，点 “确定”：
 
-![](http://osiu19fm4.bkt.clouddn.com/17-7-20/9182758.jpg)
+![](http://osiu19fm4.bkt.clouddn.com/17-7-20/19950748.jpg)
 
 至此已设置完毕。退出后用账户sa登录，成功即表示sa帐户已经启用。设置完成后。最好是重启一下计算机，然后就可以远程管理和操作数据库了。
