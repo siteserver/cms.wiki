@@ -13,7 +13,7 @@
 
 下面就按照这四步展开来详细讲解。
 
-#### 1、下载SiteServer CMS系统安装包
+#### 一、下载SiteServer CMS系统安装包
 
 可以通过官方产品网站去下载，具体下载地址为：[http://cms.siteserver.cn/download.html](http://cms.siteserver.cn/download.html)。
 
@@ -27,7 +27,7 @@
 
 注意：后面IIS配置站点时，需要把网站物理路径指向这里的： E:\siteserver_install 
 
-#### 2、新建空数据库
+#### 二、新建空数据库
 
 启动SQL Server Management Studio 管理器，如下图所示：
 
@@ -47,7 +47,7 @@
 
 在上图中只需要填写数据库名称即可，点确定即可完成数据库新建的工作。
 
-#### 3、新建IIS站点
+#### 三、新建IIS站点
 
 进入：控制面板--->系统和安全--->管理工具，如下图所示：
 
@@ -80,7 +80,7 @@
 
 到这，新建IIS站点就完成了。
 
-#### 4、运行SiteServer CMS安装程序
+#### 四、运行SiteServer CMS安装程序
 
 打开浏览器（强烈建议Chrome或Firefox），因为刚才在第3步新建IIS站点时端口填写的是99，所以浏览器地址栏输入：<br />
 http://localhost:99/siteserver/ <br />
@@ -98,18 +98,7 @@ http://localhost:99/siteserver/ <br />
 
 ![](http://osiu19fm4.bkt.clouddn.com/17-7-20/912304.jpg)
 
-如果上图提示读写权限不够的话，需要按照以下步骤赋予网站根目录（E:\siteserver_install）于相应的权限：
-
-![](http://osiu19fm4.bkt.clouddn.com/17-7-20/17869266.jpg)
-
-![](http://osiu19fm4.bkt.clouddn.com/17-7-20/92324277.jpg)
-
-如上两图所示：<br />
-+ 1、打开IIS，选中相应站点名称（此例是abc）；
-+ 2、右键弹出菜单，选择“编辑权限”，切换到“安全”选项卡； 
-+ 3、点“编辑” --> “添加” --> “高级” --> “立即查找”； 
-+ 4、选中IIS_IUSER和NETWORK_SERVICE，点“确定”； 
-+ 5、在退回到“编辑”界面时，需要对刚才添加两个用户别赋予“完全控制”权限；
+如果上图提示读写权限不够的话，则需要参考文档最后的常见问题部分的 **问题1** 进行相应的权限设置。
 
 环境检测通过之后，点击下一步按钮进入 “数据库设置” 界面，如下图所示：
 
@@ -122,6 +111,8 @@ http://localhost:99/siteserver/ <br />
 
 ![](http://osiu19fm4.bkt.clouddn.com/17-7-20/81809433.jpg)
 
+如果没有出现如上图所示界面，提示 “在与 SQL Server 建立连接时出现与网络相关的或特定于实例的错误” 之类错误时，需要参考文档最后的常见问题部分的 **问题2** 对数据库进行相应的设置。
+
 选择完了数据库之后，点击下一步，进入 “设置管理员帐号” 界面，如下图所示：
 
 ![](http://osiu19fm4.bkt.clouddn.com/17-7-20/28984547.jpg)
@@ -130,4 +121,33 @@ http://localhost:99/siteserver/ <br />
 
 ![](http://osiu19fm4.bkt.clouddn.com/17-7-20/62926236.jpg)
 
+
+#### 五、常见问题
+
+**问题1、文件夹读写权限不够** 
+
+如果在安装到环境检测这一步时提示文件夹读写权限不够，如下图所示：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-20/42963575.jpg)
+
+需要按照以下步骤赋予网站根目录（E:\siteserver_install）于相应的权限：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-20/17869266.jpg)
+
+如上图所示：<br />
++ 1、打开IIS，选中相应站点名称（此例是abc）；
++ 2、右键弹出菜单，选择“编辑权限”，切换到“安全”选项卡； 
++ 3、点“编辑” --> “添加” --> “高级” --> “立即查找”； 
++ 4、选中IIS_IUSER和NETWORK_SERVICE，点“确定”； 
++ 5、在退回到“编辑”界面时，如下图所示，需要对刚才添加两个用户别赋予“完全控制”权限；
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-20/92324277.jpg)
+
+**问题2、连接数据库出错** 
+
+如果在安装到数据库设置这一步时出现如下图所示错误：
+
+![](http://osiu19fm4.bkt.clouddn.com/17-7-20/68833544.jpg)
+
+则表示数据库连接不上，具体原因可能是：
 
