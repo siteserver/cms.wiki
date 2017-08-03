@@ -109,8 +109,16 @@ SiteServer CMS 备份与恢复主要有三种方案：
 `<configuration>`  <br />
      `<system.web> ` <br />
        ` <httpRuntime requestValidationMode="2.0" ****** /> ` <br />
-        `<pages validateRequest="false" />`   <br />
+        `<pages validateRequest="false"  ****** />`   <br />
     ` </system.web> `  <br />
 `</configuration>`
 
+#### 14、如何解决重定向的次数过多的问题？
 
+解决方法：<br />修改web.config文件中 requestValidationMode 属性值。
+
+`<configuration>`  <br />
+     `<system.web> ` <br />
+       ` <httpRuntime requestValidationMode="2.0" ****** /> ` <br /> 
+    ` </system.web> `  <br />
+`</configuration>`
