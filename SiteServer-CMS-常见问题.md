@@ -32,7 +32,7 @@
 2、安装.Net Framework（.Net Framework 4.5.2及以后版本）；
 3、安装数据库软件（Sql Server 或 MySql，无版本要求）；
 
-这样就可以开始安装SiteServer CMS系统了。
+这样就可以开始安装SiteServer CMS系统了。更详细的介绍请参考：http://docs.siteserver.cn/getting-started/prepare-install.html
 
 #### 6、如何备份和恢复站点数据？
 
@@ -41,33 +41,39 @@ SiteServer CMS 备份与恢复主要有三种方案：
 + 通过系统的站点模板功能来备份与恢复；
 + 通过第三方系统进行备份与恢复；
 
-更详细的介绍请参考：http://bbs.siteserver.cn/t/siteserver-cms/1112/2
+更详细的介绍请参考：http://docs.siteserver.cn/getting-started/backup-recover.html
 
 #### 7、Visual Studio 源码调试时无法登录后台怎么办？
 
 用Visual Studio进行源码调试，程序正常运行后，用正常的帐号和密码登录后台报错：<br />
 值不能为 null。参数名: key
 
-解决方法：<br />
-`C:\Windows\Microsoft.NET\Framework\v4.0.30319\Config\web.config ` <br />
-删除 <br />
-`<add assembly="Microsoft.VisualStudio.Web.PageInspector.Loader, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />`
-
-或者在web.config中的appSettings节点添加 <br />
-`<add key="PageInspector:ServerCodeMappingSupport" value="Disabled" />`
+解决方法： 
+```
+C:\Windows\Microsoft.NET\Framework\v4.0.30319\Config\web.config 
+```
+删除  
+```
+<add assembly="Microsoft.VisualStudio.Web.PageInspector.Loader, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+```
+或者在web.config中的appSettings节点添加  
+```
+<add key="PageInspector:ServerCodeMappingSupport" value="Disabled" />
+```
 
 #### 8、如何上传大文件？
 
 有时上传文件太大会导致出现404错误或者点击完上传按钮没有反应，解决方法是SiteServer CMS系统根目录下的web.config配置一下上传文件大小限制：
-
-`<system.webServer>`  <br />
-`   <security>` <br />
-`     <requestFiltering >` <br />
-`        <!--上传文件限制-->` <br />
-`        <requestLimits maxAllowedContentLength="2147483647" ></requestLimits>` <br />
-`     </requestFiltering>` <br />
-`   </security>` <br />
-`</system.webServer>` <br />
+```
+<system.webServer> 
+   <security> 
+     <requestFiltering > 
+        <!--上传文件限制--> 
+        <requestLimits maxAllowedContentLength="2147483647" ></requestLimits> 
+     </requestFiltering> 
+   </security> 
+</system.webServer>
+```
 
 #### 9、系统突然跳到安装界面是怎么回事？
 
@@ -105,20 +111,23 @@ SiteServer CMS 备份与恢复主要有三种方案：
 当asp.net提交<>这些字符到aspx页面时，如果未设置validaterequest="false"，就会出现错误：从客户端中检测到有潜在危险的Request.Form 值。
 
 解决方法：<br />修改web.config文件中 requestValidationMode 和 validateRequest 两个属性值。
-
-`<configuration>`  <br />
-     `<system.web> ` <br />
-       ` <httpRuntime requestValidationMode="2.0" ****** /> ` <br />
-        `<pages validateRequest="false"  ****** />`   <br />
-    ` </system.web> `  <br />
-`</configuration>`
+```
+<configuration> 
+   <system.web> 
+       <httpRuntime requestValidationMode="2.0" ****** />
+       <pages validateRequest="false"  ****** />
+   </system.web> 
+</configuration>
+```
 
 #### 14、如何解决重定向的次数过多的问题？
 
 解决方法：<br />修改web.config文件中 requestValidationMode 属性值。
 
-`<configuration>`  <br />
-     `<system.web> ` <br />
-       ` <httpRuntime requestValidationMode="2.0" ****** /> ` <br /> 
-    ` </system.web> `  <br />
-`</configuration>`
+```
+<configuration> 
+     <system.web>  
+        <httpRuntime requestValidationMode="2.0" ****** />  
+     </system.web> 
+</configuration>
+```
