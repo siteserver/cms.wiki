@@ -7,11 +7,11 @@
 * [SiteServer CMS 术语大全](https://github.com/siteserver/cms/wiki/SiteServer-CMS-术语大全)  
 * [SiteServer CMS 运行环境要求](https://github.com/siteserver/cms/wiki/SiteServer-CMS-运行环境要求)
 * [SiteServer CMS 安装前准备工作](https://github.com/siteserver/cms/wiki/SiteServer-CMS-安装前准备工作)
-* [安装 SiteServer CMS](http://docs.siteserver.cn/getting-started/install.html)
-    * SQLSERVER 数据库安装 SiteServer CMS
-    * MYSQL 数据库安装 SiteServer CMS
-    * PostgreSql 数据库安装 SiteServer CMS
-    * ORACLE 数据库安装 SiteServer CMS
+* [安装SQLSERVER 数据库]
+* [安装MYSQL 数据库]
+* [安装PostgreSql 数据库]
+* [安装ORACLE 数据库]
+* [安装 SiteServer CMS](http://docs.siteserver.cn/getting-started/install.html) 
 * [升级 SiteServer CMS](http://docs.siteserver.cn/getting-started/upgrade.html)
 * [SiteServer CMS 创建第一个站](https://github.com/siteserver/cms/wiki/用SiteServer-CMS-创建第一个网站)
 * [SiteServer CMS 备份与恢复](https://github.com/siteserver/cms/wiki/SiteServer-CMS-备份与恢复)
