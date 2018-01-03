@@ -7,17 +7,15 @@
 * [SiteServer CMS 术语大全](https://github.com/siteserver/cms/wiki/SiteServer-CMS-术语大全)  
 * [SiteServer CMS 运行环境要求](https://github.com/siteserver/cms/wiki/SiteServer-CMS-运行环境要求)
 * [SiteServer CMS 安装前准备工作](https://github.com/siteserver/cms/wiki/SiteServer-CMS-安装前准备工作)
-* [安装SQLSERVER 数据库]
-* [安装MYSQL 数据库]
-* [安装PostgreSql 数据库]
-* [安装ORACLE 数据库]
 * [安装 SiteServer CMS](http://docs.siteserver.cn/getting-started/install.html) 
-* [升级 SiteServer CMS](http://docs.siteserver.cn/getting-started/upgrade.html)
 * [SiteServer CMS 创建第一个站](https://github.com/siteserver/cms/wiki/用SiteServer-CMS-创建第一个网站)
-* [SiteServer CMS 备份与恢复](https://github.com/siteserver/cms/wiki/SiteServer-CMS-备份与恢复)
-* [SiteServer CMS 做SEO优化](https://github.com/siteserver/cms/wiki/SiteServer-CMS-如何做SEO优化)
+* [SiteServer CMS 制作第一个模板]  
 * [SiteServer CMS 常见问题](https://github.com/siteserver/cms/wiki/SiteServer-CMS-常见问题)
 * [SiteServer CMS 官方资源](https://github.com/siteserver/cms/wiki/SiteServer-CMS-官方资源)
+* [附录一、安装SQLSERVER 数据库]
+* [附录二、安装MYSQL 数据库]
+* [附录三、安装PostgreSql 数据库]
+* [附录四、安装ORACLE 数据库]
 
 
 **栏目、内容管理**
@@ -50,7 +48,7 @@
 * [模板制作实例---表单提交] 
 * [模板制作实例---投票]
 
-**设置管理**
+**SiteServer CMS 高级功能**
 * [站点设置]
 * [组别与标签设置]
 * [字段管理]
@@ -58,6 +56,9 @@
 * [跨站转发设置]
 * [定时任务管理]
 * [静态页生成设置] 
+* [SiteServer CMS 备份与恢复](https://github.com/siteserver/cms/wiki/SiteServer-CMS-备份与恢复)
+* [SiteServer CMS 做SEO优化](https://github.com/siteserver/cms/wiki/SiteServer-CMS-如何做SEO优化)
+* [升级 SiteServer CMS](http://docs.siteserver.cn/getting-started/upgrade.html)
 
 **生成管理**
 * [手动生成]
