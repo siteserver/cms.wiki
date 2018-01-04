@@ -49,61 +49,20 @@
 * [模板制作实例---投票]
 
 **SiteServer CMS 高级功能**
-* [站点设置]
-* [组别与标签设置]
-* [字段管理]
-* [上传设置]
-* [跨站转发设置]
-* [定时任务管理]
-* [静态页生成设置] 
-* [SiteServer CMS 备份与恢复](https://github.com/siteserver/cms/wiki/SiteServer-CMS-备份与恢复)
-* [SiteServer CMS 做SEO优化](https://github.com/siteserver/cms/wiki/SiteServer-CMS-如何做SEO优化)
 * [升级 SiteServer CMS](http://docs.siteserver.cn/getting-started/upgrade.html)
-
-**生成管理**
-* [手动生成]
-* [自动生成]
-* [服务组件sitesever.exe] 
-
-**站点管理**
-* [创建新站点]
-* [系统站点管理]
-* [站点访问地址管理] 
-* [站点模板管理] 
-* [辅助表管理] 
-
-**管理员管理**
-* [管理员管理] 
-* [角色管理]   
-* [管理员设置] 
-* [所属部门管理]   
-* [所在区域管理]  
-
-**用户管理**
-* [用户管理] 
-* [用户设置]   
-
-**第三方集成管理**
-* [短信集成] 
-* [支付集成]   
-
-**服务组件**
-* [服务组件管理] 
-* [定时任务管理]   
-
-**统计图表**
-* [站点数据统计] 
-* [站点访问量统计] 
-* [文件下载统计] 
-* [管理员登录统计] 
-* [会员新增数据统计] 
-
-**运行日志**
-* [运行日志管理] 
-
-**实用工具**
-* [敏感词管理] 
-* [其他实用工具]   
+* [数据备份与恢复](https://github.com/siteserver/cms/wiki/SiteServer-CMS-备份与恢复)
+* [跨栏目调用数据]
+* [内容模型与字段管理]
+* [多屏合一及跨站点内容共享方案]
+* [页面生成设置] 
+* [SiteServer CMS 服务组件及定时任务]
+* [SiteServer CMS 做SEO优化](https://github.com/siteserver/cms/wiki/SiteServer-CMS-如何做SEO优化)
+* [多服务器分离部署方案]
+* [管理员帐号与权限分配] 
+* [如何开启短信通知功能]
+* [如何开启支付功能]
+* [使用日志进行系统维护]
+* [如何提高系统的安全性] 
 
 **插件使用**
 * [为什么要使用插件]
