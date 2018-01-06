@@ -9,7 +9,7 @@
 * [SiteServer CMS 安装前准备工作](https://github.com/siteserver/cms/wiki/SiteServer-CMS-安装前准备工作)
 * [安装 SiteServer CMS](http://docs.siteserver.cn/getting-started/install.html) 
 * [SiteServer CMS 创建第一个站](https://github.com/siteserver/cms/wiki/用SiteServer-CMS-创建第一个网站)
-* [SiteServer CMS 制作第一个模板]  
+* [SiteServer CMS 基础内容维护]  
 * [SiteServer CMS 常见问题](https://github.com/siteserver/cms/wiki/SiteServer-CMS-常见问题)
 * [SiteServer CMS 官方资源](https://github.com/siteserver/cms/wiki/SiteServer-CMS-官方资源)
 * [附录一、安装SQLSERVER 数据库]
@@ -35,16 +35,21 @@
 **SiteServer CMS 模板制作**
 * [模板入门] 
 * [STL模板语言介绍]
-* [如何制作一个模板]
 * [模板的四种类型]
-* [模板的备份与还原]
 * [包含文件的使用]
-* [模板制作实例---网站导航]
+* [网站模板嵌套完整流程]
+* [模板的备份与还原]
+* [模板制作实例---网站首页]
+* [模板制作实例---内容列表页]
+* [模板制作实例---内容详情页]
+* [模板制作实例---内容搜索页]  
+* [模板制作实例---网站导航]  
+* [模板制作实例---网站头部]
+* [模板制作实例---网站底部]
 * [模板制作实例---内容分页]
 * [模板制作实例---图片显示]
 * [模板制作实例---音视频播放]
 * [模板制作实例---内容评论]
-* [模板制作实例---内容搜索]  
 
 **SiteServer CMS 高级功能**
 * [升级 SiteServer CMS](http://docs.siteserver.cn/getting-started/upgrade.html)
