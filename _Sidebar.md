@@ -3,6 +3,7 @@
 
 **新手入门**
 * [SiteServer CMS 能做什么](https://github.com/siteserver/cms/wiki/SiteServer-CMS-能做什么)
+* [SiteServer CMS 功能清单]  
 * [SiteServer CMS 如何开始](https://github.com/siteserver/cms/wiki/SiteServer-CMS-如何开始)
 * [SiteServer CMS 术语大全](https://github.com/siteserver/cms/wiki/SiteServer-CMS-术语大全)  
 * [SiteServer CMS 运行环境要求](https://github.com/siteserver/cms/wiki/SiteServer-CMS-运行环境要求)
@@ -15,7 +16,7 @@
 * [附录一、安装SQLSERVER 数据库]
 * [附录二、安装MYSQL 数据库]
 * [附录三、安装PostgreSql 数据库]
-* [附录四、安装ORACLE 数据库]
+* [附录四、安装ORACLE 数据库] 
 
 
 **SiteServer CMS 基础应用**
