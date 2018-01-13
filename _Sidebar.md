@@ -1,32 +1,46 @@
 **项目管理**
 * [路线图](https://github.com/siteserver/cms/wiki/路线图)
 
-**新手入门**
+**产品介绍**
 * [SiteServer CMS 能做什么](https://github.com/siteserver/cms/wiki/SiteServer-CMS-能做什么)
-* [SiteServer CMS 功能清单]  
-* [SiteServer CMS 如何开始](https://github.com/siteserver/cms/wiki/SiteServer-CMS-如何开始)
-* [SiteServer CMS 术语大全](https://github.com/siteserver/cms/wiki/SiteServer-CMS-术语大全)  
-* [SiteServer CMS 运行环境要求](https://github.com/siteserver/cms/wiki/SiteServer-CMS-运行环境要求)
-* [SiteServer CMS 安装前准备工作](https://github.com/siteserver/cms/wiki/SiteServer-CMS-安装前准备工作)
-* [安装 SiteServer CMS](http://docs.siteserver.cn/getting-started/install.html) 
-* [SiteServer CMS 创建第一个站](https://github.com/siteserver/cms/wiki/用SiteServer-CMS-创建第一个网站)
-* [SiteServer CMS 基础内容维护]  
-* [SiteServer CMS 常见问题](https://github.com/siteserver/cms/wiki/SiteServer-CMS-常见问题)
-* [SiteServer CMS 官方资源](https://github.com/siteserver/cms/wiki/SiteServer-CMS-官方资源)
-* [附录一、安装SQLSERVER 数据库]
-* [附录二、安装MYSQL 数据库]
-* [附录三、安装PostgreSql 数据库]
-* [附录四、安装ORACLE 数据库] 
+* [SiteServer CMS 功能清单]    
+* [SiteServer CMS 运行环境要求](https://github.com/siteserver/cms/wiki/SiteServer-CMS-运行环境要求) 
+* [SiteServer CMS 客户案例]    
+
+**新手入门**
+* [什么是内容？] 
+* [什么是页面？]  
+* [什么是模板？]  
+* [什么是STL语言？]   
+* [什么是栏目？] 
+* [什么是站点？]
+* [什么是插件？]     
+* [如何安装 SiteServer CMS？](http://docs.siteserver.cn/getting-started/install.html)  
+* [如何登录系统管理后台？] 
+* [如何创建一个站点](https://github.com/siteserver/cms/wiki/用SiteServer-CMS-创建第一个网站)
+* [如何发布一篇内容？]
+* [如何修改栏目名称？]  
+* [如何修改站点名称和Logo？]  
+* [如何浏览站点前台页面？]  
+* [附录一、SiteServer CMS 常见问题](https://github.com/siteserver/cms/wiki/SiteServer-CMS-常见问题)
+* [附录二、SiteServer CMS 官方资源](https://github.com/siteserver/cms/wiki/SiteServer-CMS-官方资源)
+* [附录三、安装IIS]
+* [附录四、安装.NET Framework]
+* [附录五、安装SQLSERVER 数据库]
+* [附录六、安装MYSQL 数据库]
+* [附录七、安装PostgreSql 数据库]
+* [附录八、安装ORACLE 数据库] 
 
 
 **SiteServer CMS 基础应用**
-* [如何创建一个站点]
+* [创建站点的两种方式]
 * [栏目的创建与管理]
 * [内容的发布与管理]
 * [模板的创建与匹配]
 * [静态页面生成]
 * [网站常用功能]
 * [创建管理员与分配权限]
+* [站点上线的一般步骤]
 
 **SiteServer CMS 模板制作**
 * [模板入门] 
